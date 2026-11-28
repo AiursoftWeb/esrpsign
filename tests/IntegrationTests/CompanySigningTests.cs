@@ -1,3 +1,4 @@
+using System.ComponentModel.DataAnnotations;
 using System.Diagnostics;
 using Aiursoft.AiurProtocol.Exceptions;
 using System.Net;
@@ -10,6 +11,7 @@ using System.Text.RegularExpressions;
 using Aiursoft.AiurProtocol.Models;
 using Aiursoft.EsrpSign.Authorization;
 using Aiursoft.EsrpSign.Entities;
+using Aiursoft.EsrpSign.Models.SigningKeysViewModels;
 using Aiursoft.EsrpSign.SDK;
 using Aiursoft.EsrpSign.SDK.Models;
 using Aiursoft.EsrpSign.Services.Signing;
@@ -520,6 +522,61 @@ public sealed class CompanySigningTests : TestBase
         await File.WriteAllBytesAsync(clearJsonPath, clearJson.Signature);
         Assert.AreEqual(0, await VerifyClearSignedWithGpg(files.Path, publicKeyPath, clearJsonPath, recoveredJsonPath));
         Assert.AreEqual(releaseText, await File.ReadAllTextAsync(recoveredJsonPath));
+    }
+
+    [TestMethod]
+    public async Task CreateKeyNameValidationAcceptsNormalLettersAndRejectsControlCharacters()
+    {
+        const string validPassphrase = "valid-passphrase-1234";
+
+        foreach (var validName in new[] { "anduinos-offline-updates", "company-pkg-{C}", "anduinos-re-env", "离线包签名密钥" })
+        {
+            var sdkReq = new CreateSigningKeyRequest { Name = validName, Passphrase = validPassphrase };
+            var sdkResults = new List<ValidationResult>();
+            Assert.IsTrue(
+                Validator.TryValidateObject(
+                    sdkReq,
+                    new ValidationContext(sdkReq),
+                    sdkResults,
+                    validateAllProperties: true),
+                $"SDK CreateSigningKeyRequest should accept '{validName}'.");
+
+            var vm = new CreateViewModel
+            {
+                Name = validName,
+                Passphrase = validPassphrase,
+                ConfirmPassphrase = validPassphrase
+            };
+            var vmResults = new List<ValidationResult>();
+            Assert.IsTrue(
+                Validator.TryValidateObject(vm, new ValidationContext(vm), vmResults, validateAllProperties: true),
+                $"Web CreateViewModel should accept '{validName}'.");
+        }
+
+        foreach (var invalidName in new[] { "bad\nname", "bad\rname", "bad\0name", "bad\u001fname", "bad\u007fname", "bad\u0085name" })
+        {
+            var sdkReq = new CreateSigningKeyRequest { Name = invalidName, Passphrase = validPassphrase };
+            Assert.IsFalse(
+                Validator.TryValidateObject(sdkReq, new ValidationContext(sdkReq), new List<ValidationResult>(), validateAllProperties: true),
+                $"SDK CreateSigningKeyRequest should reject control character in '{invalidName}'.");
+
+            var vm = new CreateViewModel
+            {
+                Name = invalidName,
+                Passphrase = validPassphrase,
+                ConfirmPassphrase = validPassphrase
+            };
+            Assert.IsFalse(
+                Validator.TryValidateObject(vm, new ValidationContext(vm), new List<ValidationResult>(), validateAllProperties: true),
+                $"Web CreateViewModel should reject control character in '{invalidName}'.");
+        }
+
+        await LoginAsAdmin();
+        using var createPage = await Http.GetAsync("/SigningKeys/Create");
+        Assert.AreEqual(HttpStatusCode.OK, createPage.StatusCode);
+        var html = WebUtility.HtmlDecode(await createPage.Content.ReadAsStringAsync());
+        Assert.Contains($"data-val-regex-pattern=\"{CreateSigningKeyRequest.NamePattern}\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain(@"\p{Cc}", html, StringComparison.Ordinal);
     }
 
     private static void RequireLinuxCryptoRuntime()

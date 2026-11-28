@@ -1,3 +1,4 @@
+using Aiursoft.EsrpSign.SDK.Models;
 using static Microsoft.Playwright.Assertions;
 
 namespace Aiursoft.EsrpSign.Tests.BrowserTests;
@@ -61,6 +62,35 @@ public class SmokeTests : BrowserTestBase
         await Expect(passphraseInput).ToHaveAttributeAsync("type", "text");
         await toggleButton.ClickAsync();
         await Expect(passphraseInput).ToHaveAttributeAsync("type", "password");
+
+        // Regression: client-side jQuery unobtrusive validation must accept names containing p, c, C, { and }.
+        var nameInput = Page.Locator("#Name");
+        var nameValidation = Page.Locator("[data-valmsg-for='Name']");
+        await Expect(nameInput).ToHaveAttributeAsync("data-val-regex-pattern", CreateSigningKeyRequest.NamePattern);
+
+        foreach (var validName in new[] { "anduinos-offline-updates", "company-pkg-{C}" })
+        {
+            await nameInput.FillAsync(validName);
+            await nameInput.BlurAsync();
+            await Expect(nameValidation).ToHaveTextAsync(string.Empty);
+        }
+
+        // Verify the rendered regex pattern works in non-Unicode JS RegExp just like jQuery Validate uses.
+        var jsValidationOk = await Page.EvaluateAsync<bool>(@"() => {
+            const pattern = document.querySelector('#Name')?.getAttribute('data-val-regex-pattern');
+            if (!pattern) return false;
+            const re = new RegExp(pattern);
+            const fullMatch = (s) => {
+                const m = re.exec(s);
+                return !!(m && m.index === 0 && m[0].length === s.length);
+            };
+            return fullMatch('anduinos-offline-updates')
+                && fullMatch('company-pkg-{C}')
+                && !fullMatch('bad\nname')
+                && !fullMatch('bad\x1fname')
+                && !fullMatch('bad\x7fname');
+        }");
+        Assert.IsTrue(jsValidationOk, "Rendered data-val-regex-pattern must validate correctly in browser JavaScript.");
     }
 
     private async Task NavigateAsync(string path)
