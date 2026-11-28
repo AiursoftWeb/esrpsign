@@ -48,7 +48,7 @@ public sealed class CreateViewModel : UiStackLayoutViewModel
 
     [Required]
     [MaxLength(64)]
-    [RegularExpression(@"[^\p{Cc}]+")]
+    [RegularExpression(CreateSigningKeyRequest.NamePattern, ErrorMessage = CreateSigningKeyRequest.NameErrorMessage)]
     public string Name { get; set; } = string.Empty;
 
     [Required]
