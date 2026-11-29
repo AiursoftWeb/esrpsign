@@ -5,6 +5,7 @@ using Aiursoft.EsrpSign.Services;
 using Aiursoft.EsrpSign.Services.Signing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
+using EFCoreSecondLevelCacheInterceptor;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -42,7 +43,7 @@ public class DashboardController(
             if (!string.IsNullOrEmpty(userId))
             {
                 var now = DateTime.UtcNow;
-                activeApiKeys = await db.PersonalApiKeys.AsNoTracking()
+                activeApiKeys = await db.PersonalApiKeys.AsNoTracking().NotCacheable()
                     .CountAsync(k => k.UserId == userId && k.ExpirationTime > now, cancellationToken);
             }
         }

@@ -50,11 +50,12 @@ public sealed class ApiKeyAuthenticationHandler(
             return AuthenticateResult.Fail("Invalid API Key.");
         }
 
+        var now = DateTime.UtcNow;
         var hash = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(token)));
         // Credential revocation must not wait for the query cache to expire.
         var key = await db.PersonalApiKeys.AsNoTracking().NotCacheable()
             .SingleOrDefaultAsync(k => k.KeyHash == hash, Context.RequestAborted);
-        if (key == null || key.ExpirationTime <= DateTime.UtcNow)
+        if (key == null || key.ExpirationTime <= now)
         {
             return AuthenticateResult.Fail("Invalid or expired API Key.");
         }
@@ -66,7 +67,29 @@ public sealed class ApiKeyAuthenticationHandler(
 
         // Rebuild current user and role claims on every request; keys carry no permission snapshot.
         var principal = await principalFactory.CreateAsync(user);
+        await RecordUsageAsync(key.Id, now, Context.RequestAborted);
         return AuthenticateResult.Success(new AuthenticationTicket(principal, Scheme.Name));
+    }
+
+    private async Task RecordUsageAsync(int keyId, DateTime now, CancellationToken cancellationToken)
+    {
+        if (db.Database.IsRelational())
+        {
+            await db.PersonalApiKeys
+                .Where(k => k.Id == keyId)
+                .ExecuteUpdateAsync(setters => setters
+                    .SetProperty(k => k.LastUsedAt, now)
+                    .SetProperty(k => k.TotalUses, k => k.TotalUses + 1), cancellationToken);
+            return;
+        }
+
+        var tracked = await db.PersonalApiKeys.SingleOrDefaultAsync(k => k.Id == keyId, cancellationToken);
+        if (tracked != null)
+        {
+            tracked.LastUsedAt = now;
+            tracked.TotalUses += 1;
+            await db.SaveChangesAsync(cancellationToken);
+        }
     }
 
     protected override Task HandleChallengeAsync(AuthenticationProperties properties)
