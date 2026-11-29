@@ -214,7 +214,7 @@ public sealed class CompanySigningTests : TestBase
             Assert.DoesNotContain(token, await laterPage.Content.ReadAsStringAsync());
         }
 
-        using (var revoked = await PostForm($"/ApiKeys/Revoke/{key.Id}", [], "/ApiKeys"))
+        using (var revoked = await PostForm($"/ApiKeys/Revoke/{key.Id}", [], $"/ApiKeys/Delete/{key.Id}"))
         {
             Assert.AreEqual(HttpStatusCode.Found, revoked.StatusCode);
         }
@@ -629,7 +629,9 @@ public sealed class CompanySigningTests : TestBase
             ["ExpirationDays"] = "7"
         });
         Assert.AreEqual(HttpStatusCode.Found, issued.StatusCode);
-        using var shown = await Http.GetAsync("/ApiKeys");
+        Assert.IsNotNull(issued.Headers.Location);
+        Assert.StartsWith("/ApiKeys/Usage/", issued.Headers.Location.OriginalString);
+        using var shown = await Http.GetAsync(issued.Headers.Location);
         shown.EnsureSuccessStatusCode();
         var match = Regex.Match(await shown.Content.ReadAsStringAsync(), @"esrp_[A-F0-9]{64}");
         Assert.IsTrue(match.Success);
