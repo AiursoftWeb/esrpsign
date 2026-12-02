@@ -9,6 +9,8 @@
 
 Aiursoft ESRP Sign is a self-hosted OpenPGP signing service for company releases built on ASP.NET Core (.NET 10).
 
+![screenshot](./screenshot.png)
+
 For local accounts, the default user name is `admin@default.com` and the default password is `Admin@123456!`. Change the password when you first sign in.
 
 ## Overview
