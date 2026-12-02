@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Bất kỳ ai cũng có thể kiểm tra dấu vân tay khóa ký của công ty và tải xuống các khóa công khai OpenPGP để xác minh các tệp phát hành ngoại tuyến.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Dịch thuật Trí tuệ nhân tạo</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Hướng dẫn song ngữ</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>Xem các khóa ký</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Xây dựng một lần, chạy ở bất kỳ đâu. Kiến trúc được đóng gói hoàn toàn trong container.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Hỗ trợ múi giờ tích hợp với USE_TZ</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI &amp; Ký hiệu trình duyệt</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Cần Checkstyle hoặc tương tự</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Mở Không gian làm việc</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Tích hợp OpenID Connect</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>Dịch vụ Ký Phóng Bản OpenPGP</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Cấu hình Docker &amp; K8s được tối ưu hóa</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Quy trình đã cấu hình sẵn cho môi trường phát triển/sản xuất</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Khóa riêng được giữ ở trạng thái mã hóa bằng mật khẩu Argon2id riêng cho từng khóa của bạn (AES-256-GCM) và ASP.NET Core Data Protection.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Xác minh công khai</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Cổng chất lượng</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Chuyển đổi với sự tự tin</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>Ký phát hành của công ty bằng các khóa OpenPGP được bảo vệ bởi quyền khóa API, mật khẩu Argon2id và Bảo vệ Dữ liệu.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Ký các sản phẩm phát hành lên đến 64 MiB từ GitLab CI bằng khóa API cá nhân, hoặc kiểm tra mật khẩu và ký trực tiếp trong trình duyệt.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Đơn giản &amp; Dễ dàng</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Đây là một dự án mẫu, nơi chúng ta bắt đầu hành trình khám phá...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Bảo vệ ba lớp</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>API TimeZoneInfo có sẵn</value>

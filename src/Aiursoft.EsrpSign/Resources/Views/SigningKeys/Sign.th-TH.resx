@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="All Signing Keys" xml:space="preserve">
+    <value>คีย์ลายเซ็นทั้งหมด</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>รหัสผ่านคีย์ Argon2</value>
+  </data>
+  <data name="Back to Key Details" xml:space="preserve">
+    <value>กลับไปยังรายละเอียดคีย์</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>คัดลอกแล้ว</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>คัดลอก</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>ดาวน์โหลด .gpg</value>
+  </data>
+  <data name="Enter key passphrase" xml:space="preserve">
+    <value>ป้อนรหัสผ่านคีย์</value>
+  </data>
+  <data name="File to Sign" xml:space="preserve">
+    <value>ไฟล์ที่ต้องการลงนาม</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) for UTF-8 text or a binary artifact." xml:space="preserve">
+    <value>สร้างลายเซ็น OpenPGP แบบแยกไฟล์ (.sig) สำหรับข้อความ UTF-8 หรือไฟล์ไบนารี</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>ซ่อนรหัสผ่าน</value>
+  </data>
+  <data name="Key ID" xml:space="preserve">
+    <value>ID ของคีย์</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>ลายเซ็นดิจิทัล OpenPGP</value>
+  </data>
+  <data name="Paste checksums, release notes, or manifest text..." xml:space="preserve">
+    <value>วางค่า checksum หมายเหตุการเผยแพร่ หรือข้อความ manifest...</value>
+  </data>
+  <data name="Selected Signing Key" xml:space="preserve">
+    <value>คีย์ลายเซ็นที่เลือก</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>แสดงรหัสผ่าน</value>
+  </data>
+  <data name="Sign File &amp; Download .sig" xml:space="preserve">
+    <value>ลงนามในไฟล์และดาวน์โหลด .sig</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>ลงนามในไฟล์ (สูงสุด 64 MiB)</value>
+  </data>
+  <data name="Sign Text &amp; Download .sig" xml:space="preserve">
+    <value>ลงนามข้อความและดาวน์โหลด .sig</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>ลงนามข้อความ (สูงสุด 64 KiB)</value>
+  </data>
+  <data name="Sign with" xml:space="preserve">
+    <value>ลงนามด้วย</value>
+  </data>
+  <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
+    <value>รองรับไฟล์ไบนารีหรือไฟล์ข้อความใด ๆ ขนาดไม่เกิน 64 MiB ส่งข้อมูลไปยังตัวลงนาม OpenPGP โดยตรง</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>ทดสอบรหัสผ่าน</value>
+  </data>
+  <data name="Text to Sign" xml:space="preserve">
+    <value>ข้อความที่ต้องการลงนาม</value>
+  </data>
+  <data name="Up to 64 KiB of UTF-8 text. Line endings are normalized to LF before signing." xml:space="preserve">
+    <value>ข้อความ UTF-8 สูงสุด 64 KiB การสิ้นสุดบรรทัดจะถูกปรับให้เป็น LF ก่อนลงนาม</value>
+  </data>
+  <data name="Verify Locally" xml:space="preserve">
+    <value>ตรวจสอบในระดับท้องถิ่น</value>
+  </data>
+
+</root>

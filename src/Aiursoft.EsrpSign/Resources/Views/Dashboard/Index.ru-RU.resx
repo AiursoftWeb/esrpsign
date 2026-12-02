@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Переводы на основе ИИ</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>Активные Bearer-токены, привязанные к вашему аккаунту для CI-конвейеров и SDK-клиентов.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>Все ключи подписи</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Все зависимости автоматически регистрируются и всегда доступны через внедрение в конструктор.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Обработка фоновых задач</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>Просмотр ключей</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Встроенное управление пользователями</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>Можно создавать ключи</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>Можно подписывать и проверять пароли</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>Выберите или создайте ключ подписи</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Имеет поддержку Docker для упрощённого и единообразного развертывания.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Предоставляет полную поддержку Docker для упрощённых, согласованных и надёжных развёртываний.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Ключи подписи компании</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Полная документация</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Проверка согласованности</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Скопировано</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>Скопируйте его Key ID для ESRP_SIGNING_KEY_ID и надёжно сохраните его парольную фразу Argon2id.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>Создать первый ключ подписи</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>Создать личный API-ключ</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Создать ключ подписи</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>Создать личный API-ключ</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Детали</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Разрабатывайте исключительно в UTC, а система автоматически преобразует и отображает даты в часовом поясе пользователя.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Оснащена встроенной системой управления файлами с автоматическим сжатием аватаров.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>Отпечаток:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Управляйте повторяющимися задачами, такими как очистка и синхронизация, с помощью комплексного графического интерфейса для мониторинга истории выполнения и журналов.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Встроенная система управления файлами</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>Создайте Bearer-ключ для ESRP_API_KEY с использованием учётной записи с правом подписи.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>ID ключа:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Управление API-ключами</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>Управление корпоративными ключами подписи OpenPGP, проверка паролей и выпуск API-ключей CI.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Модели проверяются на стороне клиента и сервера на основе аннотаций данных.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Поддержка нескольких баз данных</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>Корпоративные ключи подписи пока не созданы.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>Откройте страницу сведений о ключе, чтобы убедиться, что ваша парольная фраза разблокирует закрытый ключ, прежде чем настраивать CI.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Интеграция OpenID Connect</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>Личные API-ключи</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>Личные API-ключи наследуют ваши активные разрешения роли при каждом запросе подписи.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>Только публичная верификация</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>Публичные ключи доступны для скачивания любому для офлайн-верификации подписи.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>Быстрая настройка для CI</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Авторизация RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Прочитать документацию</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>Только чтение, публичный доступ</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Адаптивный дизайн</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Беспрепятственная интеграция с любым провайдером OpenID Connect с автоматической синхронизацией ролей.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>Подпись</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>Войдите, чтобы создать личные API-ключи для автоматической подписи релизов CI.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>Войдите, чтобы просмотреть свои разрешения, протестировать пароли или управлять персональными API-ключами.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Умные переопределения конфигурации</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Поддерживает как переменные среды, так и настройки, хранящиеся в базе данных, при этом переменные среды автоматически получают приоритет для бесшовного переопределения.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Проверка парольной фразы</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>Проверьте парольную фразу</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Панель навигации автоматически адаптируется в зависимости от ролей и разрешений пользователя.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Это шаблонный проект, с которого мы начинаем наше путешествие...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>Показать все</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Добро пожаловать</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Зачем использовать шаблон Aiursoft?</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>Ваш доступ для подписи</value>
   </data>
 
 </root>

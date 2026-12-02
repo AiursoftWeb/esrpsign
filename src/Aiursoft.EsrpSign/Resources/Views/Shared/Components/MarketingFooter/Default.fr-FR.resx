@@ -27,6 +27,9 @@
   <data name="Community" xml:space="preserve">
     <value>Communauté</value>
   </data>
+  <data name="Company OpenPGP signing and public key distribution." xml:space="preserve">
+    <value>Signature OpenPGP de l&apos;entreprise et distribution des clés publiques.</value>
+  </data>
   <data name="Contributions" xml:space="preserve">
     <value>Contributions</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Project" xml:space="preserve">
     <value>Projet</value>
+  </data>
+  <data name="Public Signing Keys" xml:space="preserve">
+    <value>Clés de signature publiques</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
     <value>Signaler un problème</value>

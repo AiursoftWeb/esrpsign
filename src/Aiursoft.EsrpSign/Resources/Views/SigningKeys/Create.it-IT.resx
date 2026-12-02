@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>Un&apos;etichetta leggibile dall&apos;utente visualizzata insieme alla chiave pubblica e all&apos;impronta OpenPGP.</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>Dopo aver creato la chiave, verrai reindirizzato alla sua pagina Dettagli, dove potrai copiare l&apos;ID della chiave e testare immediatamente la tua passphrase.</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Passphrase chiave Argon2</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>Almeno 12 caratteri</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Torna alle chiavi di firma</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>Conferma passphrase</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copiato</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>Crea chiave di firma aziendale</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Crea chiave di firma</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>Genera una nuova coppia di chiavi di firma OpenPGP protetta sia dall&apos;anello delle chiavi del server che dalla tua passphrase Argon2id.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Nascondi passphrase</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>Configurazione chiave</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
+    <value>Nome chiave</value>
+  </data>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>Riinserisci la stessa passphrase esatta</value>
+  </data>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>Protezione dei dati del server</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Mostra passphrase</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>La busta cifrata viene nuovamente avvolta dall&apos;anello delle chiavi di Data Protection di questo server.</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>La passphrase non viene mai salvata né registrata. Il materiale della chiave in chiaro viene eliminato dalla memoria immediatamente dopo ciascuna operazione.</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Protezione a tre livelli</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>Usa da 12 a 256 byte UTF-8. Conservalo nel gestore di password della tua azienda: non può essere recuperato se perso.</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>La tua passphrase deriva una chiave ad alto costo che crittografa la chiave privata OpenPGP prima dello storage.</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>Nessuna conservazione della passphrase</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>ad es. anduinos-release-2026</value>
+  </data>
+
+</root>

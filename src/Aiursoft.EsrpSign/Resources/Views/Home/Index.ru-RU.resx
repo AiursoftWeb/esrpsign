@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Любой может проверить отпечатки ключей подписания компании и скачать открытые ключи OpenPGP, чтобы проверить файлы выпуска в автономном режиме.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Искусственный интеллект — перевод</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Двухязычные руководства</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>Просмотр ключей подписи</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Соберите один раз, запускайте где угодно. Полностью контейнерная архитектура.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Встроенная поддержка часовых поясов с USE_TZ</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>Подпись в CI и браузере</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Требуется Checkstyle или аналог</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Открытое ПО</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Открыть рабочее пространство</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Интеграция OpenID Connect</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>Служба подписи релизов OpenPGP</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Оптимизированная конфигурация Docker &amp; K8s</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Готовые конвейеры для dev/prod</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Частные ключи остаются зашифрованными в состоянии покоя с помощью вашего пароля Argon2id для каждого ключа (AES-256-GCM) и защиты данных ASP.NET Core.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Публичная проверка</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Контроль качества</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Смените с уверенностью</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>Подписывайте релизы компании с помощью ключей OpenPGP, защищённых разрешениями API-ключей, паролями Argon2id и защитой данных.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Подписывайте артефакты релизов размером до 64 МБ из GitLab CI с использованием личного API-ключа, либо тестируйте пароли-фразы и подписывайте непосредственно в браузере.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Просто и легко</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Это шаблонный проект, с которого мы начинаем путешествие...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Трёхуровневая защита</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>Доступен API TimeZoneInfo</value>

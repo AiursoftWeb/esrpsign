@@ -27,6 +27,9 @@
   <data name="Community" xml:space="preserve">
     <value>Cộng đồng</value>
   </data>
+  <data name="Company OpenPGP signing and public key distribution." xml:space="preserve">
+    <value>Ký OpenPGP của công ty và phân phối khóa công khai.</value>
+  </data>
   <data name="Contributions" xml:space="preserve">
     <value>Đóng góp</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Project" xml:space="preserve">
     <value>Dự án</value>
+  </data>
+  <data name="Public Signing Keys" xml:space="preserve">
+    <value>Khóa Ký Công Khai</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
     <value>Báo cáo lỗi</value>
