@@ -1,25 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <root>
-  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
-  <resheader name="version"><value>2.0</value></resheader>
-  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
-  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>与公钥和 OpenPGP 指纹一同显示的人类可读标签。</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>创建密钥后，您将进入其详情页面，在那里可以复制密钥 ID 并立即测试您的密码短语。</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 密钥密码短语</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>至少 12 个字符</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>返回签名密钥</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>确认密码短语</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
   <data name="Create Company Signing Key" xml:space="preserve">
     <value>创建公司签名密钥</value>
   </data>
-  <data name="Name" xml:space="preserve">
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>创建签名密钥</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>生成一个新的 OpenPGP 签名密钥对，该密钥对同时受服务器密钥环和您的 Argon2id 密码短语保护。</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>隐藏密码</value>
+  </data>
+  <data name="Keep the passphrase in your company password manager. It is required every time the key signs." xml:space="preserve">
+    <value>请在公司的密码管理器中保存口令。每次签名时都需要输入。</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>密钥配置</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
     <value>密钥名称</value>
   </data>
   <data name="Key Passphrase" xml:space="preserve">
     <value>密钥口令</value>
   </data>
-  <data name="Keep the passphrase in your company password manager. It is required every time the key signs." xml:space="preserve">
-    <value>请在公司的密码管理器中保存口令。每次签名时都需要输入。</value>
+  <data name="Name" xml:space="preserve">
+    <value>密钥名称</value>
   </data>
-  <data name="Create Signing Key" xml:space="preserve">
-    <value>创建签名密钥</value>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>重新输入完全相同的密码短语</value>
   </data>
-  <data name="Cancel" xml:space="preserve">
-    <value>取消</value>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>服务器数据保护</value>
   </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>显示密码</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>加密信封会再次由本服务器的数据保护密钥环进行封装。</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>口令绝不会保存或记录。明文密钥材料会在每次操作后立即从内存中清除。</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>三层保护</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>请使用 12 到 256 个 UTF-8 字节。请将其存储在公司的密码管理器中——一旦丢失将无法恢复。</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>您的口令会派生出一个高成本密钥，用于在存储前加密 OpenPGP 私钥。</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>零口令留存</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>例如 anduinos-release-2026</value>
+  </data>
+
 </root>

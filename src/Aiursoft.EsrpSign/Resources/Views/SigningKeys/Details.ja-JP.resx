@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 キーのパスフレーズ</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>署名キーに戻る</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>CI環境変数</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>CIランナーまたはデプロイメントのシークレットにこれらの3つの変数を設定し、このキーで成果物に署名します。</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>コピーしました</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>作成日時</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>公開鍵 (.gpg) をダウンロード</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>テスト用のパスフレーズを入力してください</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>ブラウザ上で直接、分離型 OpenPGP 署名（.sig）を生成します。</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>パスフレーズを隠す</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>パスフレーズが正しくありません。</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>キーID (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>キーのアイデンティティと公開検証</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>キーリングの不一致。</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>APIキーの管理</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP 指紋</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + データ保護</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>パスフレーズが検証されました。</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>署名権限を持つアカウントの個人用Bearer APIキー</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>公開鍵APIエンドポイント</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>公開鍵ダウンロードURL</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>下のキーIDを保存し、右側のパスフレーズテストをすばやく実行して、パスワードマネージャーのエントリーを確認してください。</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>パスフレーズを表示</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>ファイルに署名（最大 64 MiB）</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>サインイン</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>テキストに署名（最大 64 KiB）</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>テキストまたはファイルを署名</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>パスフレーズのテストやリリースへの署名を行うには、権限のあるアカウントでサインインしてください。</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>このキーで署名する</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>署名キーが作成されました。</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>キーパスフレーズのテスト（Argon2）</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>パスフレーズをテスト</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Argon2idキーにより、この秘密鍵に正常にロック解除されました。</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>このキーを作成した際に設定した Argon2id パスフレーズ</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>入力されたパスフレーズでは秘密鍵をアンロックできませんでした。</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>このサーバーのデータ保護キーリングでは、保存された秘密鍵エンベロープを展開できませんでした。</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>変数</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>GnuPGで署名を検証する</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>パスフレーズが、このキーのデータ保護およびArgon2id AES-256-GCMエンベロープを正しく解除できることを確認してください。署名は生成されず、パスフレーズは保存もログ記録もされません。</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>あなたのアカウントには、企業の秘密鍵による署名または検証を行う権限がありません。</value>
+  </data>
+
+</root>

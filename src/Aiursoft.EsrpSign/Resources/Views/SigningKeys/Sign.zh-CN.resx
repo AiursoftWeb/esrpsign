@@ -1,25 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <root>
-  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
-  <resheader name="version"><value>2.0</value></resheader>
-  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
-  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
-  <data name="Sign Text" xml:space="preserve">
-    <value>签名字符串</value>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="All Signing Keys" xml:space="preserve">
+    <value>所有签名密钥</value>
   </data>
-  <data name="Text to Sign" xml:space="preserve">
-    <value>原文</value>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 密钥密码</value>
   </data>
-  <data name="Up to 64 KiB of UTF-8 text. Line endings are saved as LF." xml:space="preserve">
-    <value>最多 64 KiB 的 UTF-8 文本，换行统一使用 LF。</value>
-  </data>
-  <data name="Key Passphrase" xml:space="preserve">
-    <value>密钥口令</value>
-  </data>
-  <data name="Sign and Download" xml:space="preserve">
-    <value>签名并下载</value>
+  <data name="Back to Key Details" xml:space="preserve">
+    <value>返回密钥详情</value>
   </data>
   <data name="Back to Keys" xml:space="preserve">
     <value>返回密钥列表</value>
   </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>下载 .gpg</value>
+  </data>
+  <data name="Enter key passphrase" xml:space="preserve">
+    <value>输入密钥口令</value>
+  </data>
+  <data name="File to Sign" xml:space="preserve">
+    <value>要签名的文件</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) for UTF-8 text or a binary artifact." xml:space="preserve">
+    <value>为 UTF-8 文本或二进制工件生成分离式 OpenPGP 签名（.sig）。</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>隐藏密码</value>
+  </data>
+  <data name="Key ID" xml:space="preserve">
+    <value>密钥 ID</value>
+  </data>
+  <data name="Key Passphrase" xml:space="preserve">
+    <value>密钥口令</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP 指纹</value>
+  </data>
+  <data name="Paste checksums, release notes, or manifest text..." xml:space="preserve">
+    <value>粘贴校验和、发布说明或清单文本...</value>
+  </data>
+  <data name="Selected Signing Key" xml:space="preserve">
+    <value>已选择的签名密钥</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>显示密码短语</value>
+  </data>
+  <data name="Sign File &amp; Download .sig" xml:space="preserve">
+    <value>签名文件并下载 .sig</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>签名文件（最大 64 MiB）</value>
+  </data>
+  <data name="Sign Text" xml:space="preserve">
+    <value>签名字符串</value>
+  </data>
+  <data name="Sign Text &amp; Download .sig" xml:space="preserve">
+    <value>签名文本并下载 .sig</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>签名文本（最大 64 KiB）</value>
+  </data>
+  <data name="Sign and Download" xml:space="preserve">
+    <value>签名并下载</value>
+  </data>
+  <data name="Sign with" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
+    <value>支持任何大小不超过 64 MiB 的二进制文件或文本文件。文件将直接流式传输至 OpenPGP 签名器。</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>测试密码短语</value>
+  </data>
+  <data name="Text to Sign" xml:space="preserve">
+    <value>原文</value>
+  </data>
+  <data name="Up to 64 KiB of UTF-8 text. Line endings are normalized to LF before signing." xml:space="preserve">
+    <value>最多 64 KiB 的 UTF-8 文本。签名前会将行尾统一为 LF。</value>
+  </data>
+  <data name="Up to 64 KiB of UTF-8 text. Line endings are saved as LF." xml:space="preserve">
+    <value>最多 64 KiB 的 UTF-8 文本，换行统一使用 LF。</value>
+  </data>
+  <data name="Verify Locally" xml:space="preserve">
+    <value>本地验证</value>
+  </data>
+
 </root>

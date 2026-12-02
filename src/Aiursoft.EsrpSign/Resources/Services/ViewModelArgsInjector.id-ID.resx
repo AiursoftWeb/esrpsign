@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>Penggunaan Kunci API</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
     <value>Akses Ditolak</value>
   </data>
   <data name="Admin" xml:space="preserve">
@@ -51,6 +57,12 @@
   <data name="Click to login" xml:space="preserve">
     <value>Klik untuk masuk</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Kunci Penandatanganan Perusahaan</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Buat Kunci API</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>Buat Peran</value>
   </data>
@@ -71,6 +83,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Direktori</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Edit Kunci API</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>Edit Peran</value>
@@ -132,6 +147,9 @@
   <data name="Register" xml:space="preserve">
     <value>Daftar</value>
   </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Cabut Kunci API</value>
+  </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detail Peran</value>
   </data>
@@ -143,6 +161,9 @@
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>Keluar</value>
+  </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Penandatanganan</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Sistem</value>

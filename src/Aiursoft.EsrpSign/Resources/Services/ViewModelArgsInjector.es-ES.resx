@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>Uso de claves API</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>Claves de API</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
     <value>Acceso denegado</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
@@ -54,6 +60,12 @@
   <data name="Click to login" xml:space="preserve">
     <value>Haga clic para iniciar sesión</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Claves de firma de la empresa</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>Crear clave API</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>Crear Rol</value>
   </data>
@@ -74,6 +86,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Directorio</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>Editar clave API</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>Editar rol</value>
@@ -135,6 +150,9 @@
   <data name="Register" xml:space="preserve">
     <value>Registrarse</value>
   </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>Revocar clave API</value>
+  </data>
   <data name="Role Details" xml:space="preserve">
     <value>Detalles del Rol</value>
   </data>
@@ -146,6 +164,9 @@
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>Cerrar sesión</value>
+  </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Firma</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Sistema</value>

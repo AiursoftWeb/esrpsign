@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AI驱动翻译</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>绑定到您账户的活跃 Bearer 令牌，用于 CI 流水线及 SDK 客户端。</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>所有签名密钥</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依赖项都会自动注册，并始终可通过构造函数注入方式使用。</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>后台任务处理</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>浏览密钥</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>内置用户管理</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>可创建密钥</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>可签名和验证密码短语</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>选择或创建签名密钥</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>自带 Docker 支持，实现简化且一致的部署。</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>提供完整的Docker支持，实现简化、一致且可靠的部署。</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>公司签名密钥</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>完整文档</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>一致性验证</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>复制其 Key ID 用于 ESRP_SIGNING_KEY_ID，并妥善保存其 Argon2id 密码短语。</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>创建第一个签名密钥</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>创建个人 API 密钥</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>创建签名密钥</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>创建个人 API 密钥</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>详情</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>在开发时仅使用 UTC，系统会自动将日期转换并显示为用户的本地时间。</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>内置文件管理系统，支持头像自动压缩。</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>指纹：</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>轻松处理如清理和同步等重复性任务，并通过功能全面的图形界面监控执行历史和日志。</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>集成文件管理</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>使用具有签名权限的账户为 ESRP_API_KEY 颁发 Bearer 密钥。</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>密钥 ID：</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>管理 API 密钥</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>管理公司的 OpenPGP 签名密钥，验证密码短语，并签发 CI API 密钥。</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>模型会根据数据注解在客户端和服务器端进行验证。</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>多数据库支持</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>尚未创建任何公司签名密钥。</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>打开密钥的详细信息页面，在配置 CI 之前验证您的密码短语能够解锁私钥。</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 集成</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>个人 API 密钥</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>个人 API 密钥在每次签名请求中均继承您当前的角色权限。</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>仅限公开验证</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>公钥可供任何人下载，用于离线签名验证。</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>CI 快速设置</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>基于角色的访问控制 (RBAC) 授权</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>阅读文档</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>只读公共访问</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>响应式设计</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>无缝集成任何 OpenID Connect 提供商，并自动同步角色信息。</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>签名</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>登录以创建个人 API 密钥，用于自动化 CI 发布签名。</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>登录以查看您的权限、测试口令或管理个人 API 密钥。</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能配置覆盖</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>支持环境变量和数据库配置，环境变量具有自动优先级，可实现无缝覆盖。</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>测试密码短语</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>测试密码短语</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>导航栏会根据用户角色和权限自动调整。</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>这是一个模板项目，我们将从这里开启探索之旅...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>查看全部</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>欢迎</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>为何选择 Aiursoft 模板？</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>您的签名权限</value>
   </data>
 
 </root>

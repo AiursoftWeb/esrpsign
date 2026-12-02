@@ -27,6 +27,9 @@
   <data name="Community" xml:space="preserve">
     <value>社区</value>
   </data>
+  <data name="Company OpenPGP signing and public key distribution." xml:space="preserve">
+    <value>公司 OpenPGP 签名与公钥分发。</value>
+  </data>
   <data name="Contributions" xml:space="preserve">
     <value>贡献</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Project" xml:space="preserve">
     <value>项目</value>
+  </data>
+  <data name="Public Signing Keys" xml:space="preserve">
+    <value>公共签名密钥</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
     <value>报告问题</value>

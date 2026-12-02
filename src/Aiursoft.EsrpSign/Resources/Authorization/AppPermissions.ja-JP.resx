@@ -27,11 +27,17 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>任意のユーザーに対してロールの割り当てまたは削除を許可します。</value>
   </data>
+  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
+    <value>会社のOpenPGP署名キーの作成を許可します。</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>ロール名とその割り当てられた権限の変更を許可します。</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>ユーザーのメールアドレスやロールなどの詳細情報の変更を許可し、ユーザーのパスワードをリセットすることもできます。</value>
+  </data>
+  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
+    <value>キーパスフレーズが提供された場合、会社のキーで署名できます。</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>ロールの完全な削除を許可します。</value>
@@ -59,6 +65,9 @@
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>ユーザーへのロール割り当て</value>
+  </data>
+  <data name="Create Company Signing Keys" xml:space="preserve">
+    <value>会社署名キーの作成</value>
   </data>
   <data name="Delete Roles" xml:space="preserve">
     <value>ロールの削除</value>
@@ -95,6 +104,9 @@
   </data>
   <data name="Reboot This App" xml:space="preserve">
     <value>このアプリを再起動</value>
+  </data>
+  <data name="Sign with Company Keys" xml:space="preserve">
+    <value>会社キーで署名する</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
     <value>バックグラウンドジョブの表示</value>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>공개 키와 OpenPGP 지문과 함께 표시되는 사람이 읽을 수 있는 라벨입니다.</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>키를 생성한 후, 키 ID를 복사하고 패스프레이즈를 즉시 테스트할 수 있는 해당 키의 상세 페이지로 이동합니다.</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 키 비밀번호</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>최소 12자</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>서명 키로 돌아가기</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>구분자 확인</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>복사됨</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>회사 서명 키 생성</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>서명 키 생성</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>서버 키 링과 Argon2id 비밀번호로 보호되는 새로운 OpenPGP 서명 키 쌍을 생성합니다.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>비밀구문 숨기기</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>키 설정</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
+    <value>키 이름</value>
+  </data>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>같은 비밀번호를 다시 입력하세요</value>
+  </data>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>서버 데이터 보호</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>패스프레이즈 표시</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>암호화된 봉투는 이 서버의 데이터 보호 키 링에 의해 다시 래핑됩니다.</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>패스프레이스는 저장되거나 로그에 기록되지 않습니다. 평문 키 자료는 각 작업 직후 메모리에서 지워집니다.</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>3중 보호</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>12~256바이트의 UTF-8 문자열을 사용하세요. 회사의 비밀번호 관리자에 저장해 두세요 — 분실 시 복구할 수 없습니다.</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>패스프레이즈에서 높은 비용의 키를 유도하여 저장 전에 OpenPGP 개인 키를 암호화합니다.</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>패스프레이즈 무보관</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>예: anduinos-release-2026</value>
+  </data>
+
+</root>

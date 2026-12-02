@@ -27,11 +27,17 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>किसी भी उपयोगकर्ता को भूमिकाएँ सौंपने या हटाने की अनुमति देता है।</value>
   </data>
+  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
+    <value>कंपनी के लिए OpenPGP हस्ताक्षर कुंजियाँ बनाने की अनुमति देता है।</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>रोल नामों और उनके सौंपे गए अनुमतियों में संशोधन की अनुमति देता है।</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>उपयोगकर्ता के विवरण जैसे ईमेल और भूमिकाओं में संशोधन की अनुमति देता है, और उपयोगकर्ता के पासवर्ड को रीसेट भी कर सकता है।</value>
+  </data>
+  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
+    <value>जब की पासफ्रेज़ प्रदान किया जाता है, तो कंपनी की कुंजियों से हस्ताक्षर करने की अनुमति देता है।</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>भूमिकाओं को स्थायी रूप से हटाने की अनुमति देता है।</value>
@@ -59,6 +65,9 @@
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>उपयोगकर्ताओं को भूमिकाएँ नियत करें</value>
+  </data>
+  <data name="Create Company Signing Keys" xml:space="preserve">
+    <value>कंपनी साइनिंग कुंजियाँ बनाएं</value>
   </data>
   <data name="Delete Roles" xml:space="preserve">
     <value>भूमिकाएँ हटाएँ</value>
@@ -95,6 +104,9 @@
   </data>
   <data name="Reboot This App" xml:space="preserve">
     <value>इस ऐप को पुनरारंभ करें</value>
+  </data>
+  <data name="Sign with Company Keys" xml:space="preserve">
+    <value>कंपनी की कुंजियों के साथ हस्ताक्षर करें</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
     <value>बैकग्राउंड जॉब्स देखें</value>

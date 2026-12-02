@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>API 金鑰使用</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API 金鑰</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
     <value>存取被拒</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
@@ -54,6 +60,12 @@
   <data name="Click to login" xml:space="preserve">
     <value>點擊登入</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>公司簽章金鑰</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>建立 API 金鑰</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>建立角色</value>
   </data>
@@ -74,6 +86,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>目錄</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>編輯 API 金鑰</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>編輯角色</value>
@@ -135,6 +150,9 @@
   <data name="Register" xml:space="preserve">
     <value>註冊</value>
   </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>撤銷 API 金鑰</value>
+  </data>
   <data name="Role Details" xml:space="preserve">
     <value>角色詳細資訊</value>
   </data>
@@ -146,6 +164,9 @@
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>登出</value>
+  </data>
+  <data name="Signing" xml:space="preserve">
+    <value>簽章</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>系統</value>

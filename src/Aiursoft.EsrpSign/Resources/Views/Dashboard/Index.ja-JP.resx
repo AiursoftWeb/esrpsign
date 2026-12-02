@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AIによる翻訳</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>CIパイプラインやSDKクライアント向けにアカウントに紐付けられたアクティブなBearerトークン。</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>すべての署名キー</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>すべての依存関係は自動的に登録され、コンストラクタインジェクションを通じて常に利用可能です。</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>キーを表示</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>組み込みユーザー管理</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>キーを作成できます</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>パスフレーズの署名と検証が可能</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>署名キーを選択または作成</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Docker対応を備えており、シンプルで一貫性のあるデプロイを実現します。</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>完全なDockerサポートにより、簡素化された一貫性のある信頼性の高いデプロイを実現します。</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>会社署名キー</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>包括的なドキュメント</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>整合性検証</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>コピーしました</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>ESRP_SIGNING_KEY_ID 用の Key ID をコピーし、Argon2id パスフレーズを安全に保管してください。</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>最初の署名キーを作成</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>個人用 API キーを作成</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>署名キーを作成</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>個人用APIキーを作成する</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>詳細</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>UTCで専用に開発し、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>アバターの自動圧縮機能を備えた組み込みファイル管理システムを搭載しています。</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>フィンガープリント：</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>定期実行されるジョブ（クリーンアップや同期など）を、実行履歴およびログの監視が可能な包括的なGUIで管理します。</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>統合ファイル管理</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>署名権限を持つアカウントを使用して、ESRP_API_KEY の Bearer キーを発行してください。</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>キーID:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>APIキーを管理</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>企業のOpenPGP署名キーを管理し、パスフレーズを検証して、CI APIキーを発行します。</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>モデルはデータ注釈に基づいて、クライアントおよびサーバーの両方で検証されます。</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>複数データベースサポート</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>企業署名キーはまだ作成されていません。</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>CIを設定する前に、キーの詳細ページを開いて、パスフレーズで秘密鍵がロック解除できることを確認してください。</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect連携</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>個人用APIキー</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>個人用APIキーは、すべての署名リクエストにおいて、あなたの現在のロール権限を継承します。</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>公開検証のみ</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>公開鍵は誰でもダウンロードでき、オフラインでの署名検証に使用できます。</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>CI のクイックセットアップ</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC認可</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>ドキュメントを読む</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>読み取り専用パブリックアクセス</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>レスポンシブデザイン</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>あらゆるOpenID Connectプロバイダーとシームレスに統合し、ロールの自動同期を実現します。</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>署名</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>サインイン</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>サインインして、自動CIリリース署名用の個人APIキーを作成してください。</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>ログインして、権限の表示、パスフレーズのテスト、または個人用APIキーの管理を行えます。</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>スマート設定オーバーライド</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>環境変数とデータベースバックエンド設定の両方をサポートしており、環境変数に自動的に優先順位が与えられ、スムーズな上書きが可能になります。</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>パスフレーズをテスト</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>パスフレーズをテスト</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>ナビゲーションバーはユーザーの役割と権限に基づいて自動的に調整されます。</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>すべて表示</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>ようこそ</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Aiursoftテンプレートを使用する理由</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>あなたの署名アクセス</value>
   </data>
 
 </root>

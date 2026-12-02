@@ -27,11 +27,17 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Permite atribuirea sau eliminarea rolurilor pentru orice utilizator.</value>
   </data>
+  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
+    <value>Permite crearea cheilor de semnare OpenPGP pentru companie.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Permite modificarea numelor rolurilor și a permisiunilor atribuite acestora.</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Permite modificarea detaliilor utilizatorului, cum ar fi adresa de e-mail și rolurile, și poate, de asemenea, să reseteze parolele utilizatorilor.</value>
+  </data>
+  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
+    <value>Permite semnătura cu cheile companiei atunci când fraza de parolă a cheii este furnizată.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permite ștergerea permanentă a rolurilor.</value>
@@ -59,6 +65,9 @@
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>Atribuie Roluri Utilizatorilor</value>
+  </data>
+  <data name="Create Company Signing Keys" xml:space="preserve">
+    <value>Creare chei de semnare pentru companie</value>
   </data>
   <data name="Delete Roles" xml:space="preserve">
     <value>Șterge Roluri</value>
@@ -95,6 +104,9 @@
   </data>
   <data name="Reboot This App" xml:space="preserve">
     <value>Repornește această aplicație</value>
+  </data>
+  <data name="Sign with Company Keys" xml:space="preserve">
+    <value>Semnare cu cheile companiei</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
     <value>Vizualizează sarcinile în fundal</value>

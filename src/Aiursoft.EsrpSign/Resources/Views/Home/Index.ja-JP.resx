@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>誰でも企業の署名キーのフィンガープリントを確認し、OpenPGP公開鍵をダウンロードして、リリースファイルをオフラインで検証できます。</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>人工知能翻訳</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>二か国語チュートリアル</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>署名鍵を表示</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>一度構築すれば、どこでも実行可能。完全にコンテナ化されたアーキテクチャ。</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>USE_TZによる組み込みタイムゾーンサポート</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CIおよびブラウザでの署名</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Checkstyleまたは同等のツールが必要</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>オープンソース</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>ワークスペースを開く</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 連携</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>OpenPGP リリース署名サービス</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>最適化された Docker &amp; K8s 設定</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>開発/本番環境用の事前設定済みパイプライン</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>秘密鍵は、キーごとの Argon2id パスフレーズ（AES-256-GCM）および ASP.NET Core Data Protection により、保存時に暗号化されます。</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>公開検証</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>品質ゲート</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>自信を持ってシフト</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>APIキー権限、Argon2idパスフレーズ、およびデータ保護によって保護されたOpenPGPキーで企業のリリースに署名します。</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>個人用APIキーを使用してGitLab CIから最大64 MiBのリリース成果物に署名するか、パスフレーズをテストしてブラウザから直接署名できます。</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>シンプルで簡単</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>これはテンプレートプロジェクトであり、ここからボイジャーの旅が始まります...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>3層保護</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>TimeZoneInfo API 利用可能</value>

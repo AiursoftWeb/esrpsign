@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Enter between 1 and 65,536 bytes of text." xml:space="preserve">
+    <value>Geben Sie zwischen 1 und 65.536 Bytes Text ein.</value>
+  </data>
+  <data name="Select a non-empty file to sign." xml:space="preserve">
+    <value>Wählen Sie eine nicht leere Datei zum Signieren aus.</value>
+  </data>
+  <data name="The file must not exceed 64 MiB." xml:space="preserve">
+    <value>Die Datei darf 64 MiB nicht überschreiten.</value>
+  </data>
+  <data name="The key passphrase is incorrect." xml:space="preserve">
+    <value>Das Schlüsselpasswort ist falsch.</value>
+  </data>
+  <data name="Use at least 12 characters and no more than 256 UTF-8 bytes." xml:space="preserve">
+    <value>Verwenden Sie mindestens 12 Zeichen und höchstens 256 UTF-8-Bytes.</value>
+  </data>
+
+</root>

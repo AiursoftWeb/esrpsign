@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 密钥密码短语</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>返回签名密钥</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>CI 环境变量</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>在 CI 运行器或部署密钥中配置这三个变量，以使用此密钥对制品进行签名。</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>创建于</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>下载公钥 (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>输入密码短语以测试</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>直接在浏览器中生成分离的 OpenPGP 签名（.sig）。</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>隐藏密码</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>密码短语不正确。</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>密钥 ID（ESRP_SIGNING_KEY_ID）</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>密钥身份与公钥验证</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>密钥环不匹配。</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>管理 API 密钥</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP 指纹</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + 数据保护</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>密码短语已验证。</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>具有签名权限的账户的个人 Bearer API 密钥</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>公钥 API 端点</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>公钥下载 URL</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>请保存下方的密钥 ID，并在右侧运行快速密码短语测试，以确认您的密码管理器条目。</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>显示密码短语</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>签署文件（最大 64 MiB）</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>签署文本（最大 64 KiB）</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>签署文本或文件</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>请使用授权账户登录，以测试密码短语或签署发布版本。</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>使用此密钥签名</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>签名密钥已创建。</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>测试密钥口令 (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>测试密码</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Argon2id 密钥已成功解锁此私钥。</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>创建此密钥时设置的 Argon2id 密码短语</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>无法使用您输入的密码短语解锁私钥。</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>此服务器的数据保护密钥环无法解包已存储的私钥信封。</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>变量</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>使用 GnuPG 验证签名</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>验证您的密码短语能够解锁此密钥的数据保护及 Argon2id AES-256-GCM 封装。不会生成签名，且密码短语永远不会被存储或记录。</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>您的账户没有权限使用公司私钥进行签名或验证。</value>
+  </data>
+
+</root>

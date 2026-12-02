@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Mật khẩu khóa Argon2</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Quay lại Chìa khóa Ký</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>Biến môi trường CI</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Cấu hình ba biến này trong trình chạy CI hoặc các bí mật triển khai của bạn để ký các sản phẩm bằng khóa này.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Đã sao chép</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Đã tạo</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Tải xuống khóa công khai (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Nhập mật khẩu để kiểm tra</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Tạo chữ ký OpenPGP tách rời (.sig) trực tiếp trong trình duyệt của bạn.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Ẩn mật khẩu</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Mật khẩu không chính xác.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>ID khóa (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Danh tính khóa &amp; Xác minh công khai</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Không khớp vòng khóa.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Quản lý Khóa API</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>Dấu vân tay OpenPGP</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Bảo vệ dữ liệu</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Đã xác minh mật khẩu.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>Khóa API Bearer cá nhân từ tài khoản có quyền ký</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Điểm cuối API khóa công khai</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>URL tải khóa công khai</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Lưu Key ID bên dưới và chạy một bài kiểm tra mật khẩu nhanh ở bên phải để xác nhận mục quản lý mật khẩu của bạn.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Hiển thị mật khẩu</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Ký tệp (tối đa 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Chữ ký văn bản (tối đa 64 KiB)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Ký văn bản hoặc tệp</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Đăng nhập bằng tài khoản được ủy quyền để kiểm tra mật khẩu hoặc ký các bản phát hành.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Ký bằng Khóa này</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>Đã tạo khóa ký.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Kiểm tra Mật khẩu chính của Khóa (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Kiểm tra mật khẩu</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Khóa Argon2id đã mở khóa thành công khóa riêng tư này.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>Mật khẩu Argon2id được đặt khi tạo khóa này</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>Không thể mở khóa khóa riêng tư bằng mật khẩu bạn đã nhập.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>Chuỗi khóa Bảo vệ Dữ liệu của máy chủ này không thể giải mã phong bì khóa riêng tư đã lưu trữ.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Biến</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>Xác minh chữ ký bằng GnuPG</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Xác minh rằng mật khẩu của bạn mở khóa phong bì Data Protection và Argon2id AES-256-GCM của khóa này. Không có chữ ký nào được tạo ra và mật khẩu sẽ không bao giờ được lưu trữ hoặc ghi lại.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Tài khoản của bạn không có quyền ký bằng hoặc xác minh các khóa riêng tư của công ty.</value>
+  </data>
+
+</root>

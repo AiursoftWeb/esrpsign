@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>API 키 사용량</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API 키</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
     <value>액세스 거부됨</value>
   </data>
   <data name="Account Settings" xml:space="preserve">
@@ -54,6 +60,12 @@
   <data name="Click to login" xml:space="preserve">
     <value>로그인하려면 클릭</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>회사 서명 키</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>API 키 생성</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>역할 생성</value>
   </data>
@@ -74,6 +86,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>디렉터리</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>API 키 편집</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>역할 편집</value>
@@ -135,6 +150,9 @@
   <data name="Register" xml:space="preserve">
     <value>회원가입</value>
   </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>API 키 폐기</value>
+  </data>
   <data name="Role Details" xml:space="preserve">
     <value>역할 상세 정보</value>
   </data>
@@ -146,6 +164,9 @@
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>로그아웃</value>
+  </data>
+  <data name="Signing" xml:space="preserve">
+    <value>서명</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>시스템</value>
