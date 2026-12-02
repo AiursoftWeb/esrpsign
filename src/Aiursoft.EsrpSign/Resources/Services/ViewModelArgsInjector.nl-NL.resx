@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Access Denied" xml:space="preserve">
+      <data name="API Key Usage" xml:space="preserve">
+    <value>API-sleutelgebruik</value>
+  </data>
+  <data name="API Keys" xml:space="preserve">
+    <value>API-sleutels</value>
+  </data>
+  <data name="Access Denied" xml:space="preserve">
     <value>Toegang geweigerd</value>
   </data>
   <data name="Admin" xml:space="preserve">
@@ -51,6 +57,12 @@
   <data name="Click to login" xml:space="preserve">
     <value>Klik om in te loggen</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Ondertekeningsleutels van het bedrijf</value>
+  </data>
+  <data name="Create API Key" xml:space="preserve">
+    <value>API-sleutel maken</value>
+  </data>
   <data name="Create Role" xml:space="preserve">
     <value>Rol aanmaken</value>
   </data>
@@ -71,6 +83,9 @@
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Map</value>
+  </data>
+  <data name="Edit API Key" xml:space="preserve">
+    <value>API-sleutel bewerken</value>
   </data>
   <data name="Edit Role" xml:space="preserve">
     <value>Rol bewerken</value>
@@ -132,6 +147,9 @@
   <data name="Register" xml:space="preserve">
     <value>Registreren</value>
   </data>
+  <data name="Revoke API Key" xml:space="preserve">
+    <value>API-sleutel intrekken</value>
+  </data>
   <data name="Role Details" xml:space="preserve">
     <value>Rolgegevens</value>
   </data>
@@ -143,6 +161,9 @@
   </data>
   <data name="Sign out" xml:space="preserve">
     <value>Uitloggen</value>
+  </data>
+  <data name="Signing" xml:space="preserve">
+    <value>Ondertekening</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Systeem</value>

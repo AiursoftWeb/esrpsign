@@ -81,6 +81,13 @@ public class ViewModelArgsInjector(
         _ = localizer["Register"];
     
         _ = localizer["Delete Account"];
+        _ = localizer["API Key Usage"];
+        _ = localizer["API Keys"];
+        _ = localizer["Company Signing Keys"];
+        _ = localizer["Create API Key"];
+        _ = localizer["Edit API Key"];
+        _ = localizer["Revoke API Key"];
+        _ = localizer["Signing"];
     }
 
     public void InjectSimple(

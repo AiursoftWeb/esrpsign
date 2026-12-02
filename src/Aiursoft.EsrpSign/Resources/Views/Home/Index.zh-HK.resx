@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>任何人皆可查閱公司簽名金鑰指紋，並下載 OpenPGP 公鑰以離線驗證發布檔案。</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>人工智能翻譯</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>雙語教程</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>瀏覽簽署金鑰</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>一次建構，随处執行。完全容器化架構。</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>內建時區支援，使用 USE_TZ</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI 同瀏覽器簽名</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>需要 Checkstyle 或類似工具</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>開源</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>開啟工作區</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect 整合</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>OpenPGP 版本簽署服務</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>優化的 Docker 與 K8s 設定</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>預設的開發/生產環境管線</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>私鑰在靜態時會透過你為每個金鑰設定的 Argon2id 密碼（AES-256-GCM）及 ASP.NET Core Data Protection 保持加密狀態。</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>公開驗證</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>品質門檻</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>放心轉移</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>登入</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>使用受 API 金鑰權限、Argon2id 密碼及資料保護保護嘅 OpenPGP 金鑰簽署公司發布版本。</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>使用個人 API 金鑰從 GitLab CI 簽署最大 64 MiB 的發布工件，或測試密碼並直接在瀏覽器中簽署。</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>簡單而容易</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>這是一個模板項目，我們由此展開探索之旅...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>三層保護</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>提供 TimeZoneInfo API</value>

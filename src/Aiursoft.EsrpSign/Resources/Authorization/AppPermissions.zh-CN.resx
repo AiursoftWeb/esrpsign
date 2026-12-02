@@ -27,11 +27,17 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>允许为任何用户分配或移除角色。</value>
   </data>
+  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
+    <value>允许为公司创建 OpenPGP 签名密钥。</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>允许修改角色名称及其分配的权限。</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>允许修改用户详细信息（如邮箱和角色），并可重置用户密码。</value>
+  </data>
+  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
+    <value>提供正确的密钥口令后，允许使用公司密钥执行签名。</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>允许永久删除角色。</value>
@@ -59,6 +65,9 @@
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>为用户分配角色</value>
+  </data>
+  <data name="Create Company Signing Keys" xml:space="preserve">
+    <value>创建公司密钥</value>
   </data>
   <data name="Delete Roles" xml:space="preserve">
     <value>删除角色</value>
@@ -96,6 +105,9 @@
   <data name="Reboot This App" xml:space="preserve">
     <value>重启此应用</value>
   </data>
+  <data name="Sign with Company Keys" xml:space="preserve">
+    <value>调用公司密钥执行签名</value>
+  </data>
   <data name="View Background Jobs" xml:space="preserve">
     <value>查看后台任务</value>
   </data>
@@ -103,16 +115,4 @@
     <value>查看系统上下文</value>
   </data>
 
-  <data name="Create Company Signing Keys" xml:space="preserve">
-    <value>创建公司密钥</value>
-  </data>
-  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
-    <value>允许为公司创建 OpenPGP 签名密钥。</value>
-  </data>
-  <data name="Sign with Company Keys" xml:space="preserve">
-    <value>调用公司密钥执行签名</value>
-  </data>
-  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
-    <value>提供正确的密钥口令后，允许使用公司密钥执行签名。</value>
-  </data>
 </root>

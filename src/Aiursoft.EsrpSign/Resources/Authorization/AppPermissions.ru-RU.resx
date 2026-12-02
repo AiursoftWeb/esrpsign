@@ -27,11 +27,17 @@
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Разрешает назначение или снятие ролей для любого пользователя.</value>
   </data>
+  <data name="Allows creating OpenPGP signing keys for the company." xml:space="preserve">
+    <value>Позволяет создавать ключи подписи OpenPGP для компании.</value>
+  </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Разрешает изменение названий ролей и их назначенных разрешений.</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Разрешает изменение данных пользователя, таких как email и роли, а также позволяет сбрасывать пароли пользователей.</value>
+  </data>
+  <data name="Allows signing with company keys when the key passphrase is provided." xml:space="preserve">
+    <value>Позволяет выполнять подпись с использованием корпоративных ключей при вводе пароля ключа.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Разрешает окончательное удаление ролей.</value>
@@ -59,6 +65,9 @@
   </data>
   <data name="Assign Roles to Users" xml:space="preserve">
     <value>Назначение ролей пользователям</value>
+  </data>
+  <data name="Create Company Signing Keys" xml:space="preserve">
+    <value>Создание ключей подписи компании</value>
   </data>
   <data name="Delete Roles" xml:space="preserve">
     <value>Удаление ролей</value>
@@ -95,6 +104,9 @@
   </data>
   <data name="Reboot This App" xml:space="preserve">
     <value>Перезапустить это приложение</value>
+  </data>
+  <data name="Sign with Company Keys" xml:space="preserve">
+    <value>Подпись ключами компании</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
     <value>Просмотр фоновых заданий</value>

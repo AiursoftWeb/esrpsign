@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>一個可讀性高的標籤，會與公鑰及 OpenPGP 指紋一同顯示。</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>建立金鑰後，您將被帶到其詳細資訊頁面，在那裡您可以複製金鑰 ID 並立即測試您的通行密碼。</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 金鑰密語</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>至少 12 個字元</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>返回簽章金鑰</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>確認密碼</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已複製</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>建立公司簽章金鑰</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>建立簽章金鑰</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>產生一組新的 OpenPGP 簽章金鑰對，並同時以伺服器金鑰圈與您的 Argon2id 通行密字進行保護。</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>隱藏通行密語</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>金鑰設定</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
+    <value>金鑰名稱</value>
+  </data>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>重新輸入完全相同的通行密語</value>
+  </data>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>伺服器資料保護</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>顯示通行密語</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>加密封包會再次由本機伺服器的資料保護金鑰圈進行包裝。</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>通行密碼絕不会被儲存或記錄。明文金鑰資料會在每次操作後立即從記憶體中清除。</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>三層保護</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>請使用 12 至 256 個 UTF-8 位元組。請將其儲存在公司的密碼管理器中——一旦遺失，將無法復原。</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>您的通行密語會推導出一個高成本金鑰，用於在儲存前加密 OpenPGP 私密金鑰。</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>零密碼保留</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>例如 anduinos-release-2026</value>
+  </data>
+
+</root>
