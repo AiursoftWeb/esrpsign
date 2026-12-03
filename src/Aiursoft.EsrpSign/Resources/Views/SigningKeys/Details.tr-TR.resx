@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2 Anahtar Parolası</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>İmzalama Anahtarlarına Dön</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>CI Ortam Değişkenleri</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Bu anahtarla artefaktları imzalamak için bu üç değişkeni CI çalıştırıcınızda veya dağıtım gizli bilgilerinde yapılandırın.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopyalandı</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oluşturulma</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Kamu Anahtarını İndir (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Test için şifre girin</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Tarafsız bir OpenPGP imzasını (.sig) doğrudan tarayıcınızda oluşturun.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Parolayı Gizle</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Hatalı geçiş ifadesi.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>Anahtar Kimliği (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Anahtar Kimliği ve Halka Açık Doğrulama</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Anahtar halkası eşleşmedi.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>API Anahtarlarını Yönet</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP Parmak İzi</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Veri Koruması</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Parola doğrulandı.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>İmzalama yetkisine sahip bir hesaptan kişisel Bearer API anahtarı</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Herkese Açık Anahtar API Uç Noktası</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>Genel Anahtar İndirme URL&apos;si</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Aşağıdaki Anahtar Kimliğini kaydedin ve şifre yöneticinizdeki girdiyi doğrulamak için sağdaki hızlı parola testini çalıştırın.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Parolayı Göster</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Dosyayı İmzala (en fazla 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Giriş Yap</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Metni İmzala (64 KiB&apos;ye kadar)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Metin veya Dosyayı İmzala</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Parola testlerini yapmak veya sürümleri imzalamak için yetkili bir hesapla oturum açın.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Bu Anahtarla İmzala</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>İmzalama anahtarı oluşturuldu.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Anahtar Parolasını Test Et (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Parolayı Test Et</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Argon2id anahtarı bu özel anahtarı başarıyla açtı.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>Bu anahtar oluşturulurken ayarlanan Argon2id geçiş ifadesi</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>Girdiğiniz parola ile özel anahtarın kilidi açılamadı.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>Bu sunucunun Veri Koruması anahtar halkası, depolanan özel anahtar zarfını açamadı.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Değişken</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>GnuPG ile İmzayı Doğrula</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Geçiş sözünüzün bu anahtarın Data Protection ve Argon2id AES-256-GCM zarfını açtığını doğrulayın. İmza üretilmez ve geçiş sözü asla saklanmaz veya günlüklenmez.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Hesabınızın şirket özel anahtarlarıyla imzalama veya doğrulama izni yoktur.</value>
+  </data>
+
+</root>

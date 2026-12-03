@@ -27,6 +27,9 @@
   <data name="Community" xml:space="preserve">
     <value>Comunitate</value>
   </data>
+  <data name="Company OpenPGP signing and public key distribution." xml:space="preserve">
+    <value>Semnare OpenPGP a companiei și distribuția cheilor publice.</value>
+  </data>
   <data name="Contributions" xml:space="preserve">
     <value>Contribuții</value>
   </data>
@@ -47,6 +50,9 @@
   </data>
   <data name="Project" xml:space="preserve">
     <value>Proiect</value>
+  </data>
+  <data name="Public Signing Keys" xml:space="preserve">
+    <value>Chei publice de semnare</value>
   </data>
   <data name="Report an Issue" xml:space="preserve">
     <value>Raportează o Problemă</value>

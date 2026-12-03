@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Herkes, şirket imza anahtarı parmak izlerini inceleyebilir ve OpenPGP açık anahtarlarını indirerek sürüm dosyalarını çevrimdışı doğrulayabilir.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Yapay Zeka Çevirisi</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Çift Dilli Eğitimler</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>İmzalama Anahtarlarını Gözden Geçir</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Bir kez derle, her yerde çalıştır. Tamamen konteynerli mimari.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>USE_TZ ile yerleşik saat dilimi desteği</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI ve Tarayıcı İmzalama</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Checkstyle veya benzeri araçlar gerekli</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Açık Kaynak</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Çalışma Alanını Aç</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect Entegrasyonu</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>OpenPGP Sürüm İmzalama Hizmeti</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimize edilmiş Docker &amp; K8s yapılandırması</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Geliştirme/üretim için önceden yapılandırılmış boru hatları</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Özel anahtarlar, anahtar başına Argon2id parolanız (AES-256-GCM) ve ASP.NET Core Veri Koruması ile dinlenme sırasında şifreli olarak saklanır.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Herkese Açık Doğrulama</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Kalite Kapısı</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Güvenle geçiş yapın</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Giriş Yap</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>API anahtar yetkileri, Argon2id parolaları ve Veri Koruması ile korunan OpenPGP anahtarlarıyla şirket sürümlerini imzalayın.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Kişisel bir API anahtarı ile GitLab CI&apos;den en fazla 64 MiB boyutundaki sürüm artefaktlarını imzalayın veya şifreleri test edip doğrudan tarayıcıda imzalayın.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Basit &amp; Kolay</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Bu, yolculuğa başladığımız bir şablon projedir...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Üç Katmanlı Koruma</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>TimeZoneInfo API mevcut</value>
