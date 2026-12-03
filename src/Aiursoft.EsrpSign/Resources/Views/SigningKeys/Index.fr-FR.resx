@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Company Signing Keys" xml:space="preserve">
+    <value>Clés de signature de l&apos;entreprise</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copié</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Créer une clé de signature</value>
+  </data>
+  <data name="Create your first company OpenPGP key to start signing releases and publishing verifiable public keys." xml:space="preserve">
+    <value>Créez votre première clé OpenPGP d&apos;entreprise pour commencer à signer les versions et publier des clés publiques vérifiables.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Créée</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Détails</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>Télécharger .gpg</value>
+  </data>
+  <data name="Inspect key IDs and fingerprints, download OpenPGP public keys, verify passphrases, or sign release files." xml:space="preserve">
+    <value>Inspectez les identifiants et empreintes des clés, téléchargez les clés publiques OpenPGP, vérifiez les phrases de passe ou signez les fichiers de publication.</value>
+  </data>
+  <data name="Key ID (UUID)" xml:space="preserve">
+    <value>ID de clé (UUID)</value>
+  </data>
+  <data name="No company signing keys yet" xml:space="preserve">
+    <value>Aucune clé de signature d&apos;entreprise pour le moment</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>Empreinte OpenPGP</value>
+  </data>
+  <data name="OpenPGP · Argon2id" xml:space="preserve">
+    <value>OpenPGP · Argon2id</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>Signer</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Tester la phrase de passe</value>
+  </data>
+
+</root>

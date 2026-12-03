@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Keys" xml:space="preserve">
+    <value>API-ключи</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Ключ API отозван.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Ключ API обновлён.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Пагинация API-ключей</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Действия</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активные</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Активные ключи</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Все</value>
+  </data>
+  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>API-ключ наследует разрешения вашей текущей учётной записи и доступ к подписи. Отправляйте его с использованием Authorization: Bearer. Вы можете изменить срок действия любого ключа (до 100 лет) без изменения секретного ключа.</value>
+  </data>
+  <data name="Automate artifact signing with personal API keys" xml:space="preserve">
+    <value>Автоматизируйте подпись артефактов с помощью личных API-ключей</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Сбросить фильтры</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Сортировка по столбцу</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Создать новый ключ</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Создайте свой первый ключ</value>
+  </data>
+  <data name="Create a personal API key to authenticate CI pipelines, SDK clients, or signing scripts using your current permissions." xml:space="preserve">
+    <value>Создайте личный API-ключ для аутентификации CI-конвейеров, SDK-клиентов или скриптов подписи с использованием ваших текущих разрешений.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Создан</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редактировать</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Истекшие</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Истёкшие ключи</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Скоро истекут</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Скоро истекает</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Фильтр по статусу</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Последнее использование</value>
+  </data>
+  <data name="Manage personal Bearer tokens for automated signing, CI pipelines, and the EsrpSign SDK." xml:space="preserve">
+    <value>Управляйте персональными Bearer-токенами для автоматической подписи, CI-конвейеров и EsrpSign SDK.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Больше всего вызовов</value>
+  </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Имя / Ключ</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Никогда</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Сначала новые</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Далее</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Нет API-ключей, соответствующих вашему текущему фильтру.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Предыдущая</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Недавно использованные</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Отозвать</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Поиск API-ключей</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Поиск по имени или префиксу...</value>
+  </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Показано {0}–{1} из {2}</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Сортировка API-ключей</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Статус / Срок действия</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Всего вызовов</value>
+  </data>
+  <data name="Use" xml:space="preserve">
+    <value>Использование</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Ваши API-ключи</value>
+  </data>
+
+</root>

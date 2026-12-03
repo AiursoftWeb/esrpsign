@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Company Signing Keys" xml:space="preserve">
+    <value>คีย์ลายเซ็นของบริษัท</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>คัดลอกแล้ว</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>คัดลอก</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>สร้างคีย์ลายเซ็น</value>
+  </data>
+  <data name="Create your first company OpenPGP key to start signing releases and publishing verifiable public keys." xml:space="preserve">
+    <value>สร้างคีย์ OpenPGP ของบริษัทแรกของคุณเพื่อเริ่มลงนามในเวอร์ชันที่ปล่อยและเผยแพร่คีย์สาธารณะที่ตรวจสอบได้</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>รายละเอียด</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>ดาวน์โหลด .gpg</value>
+  </data>
+  <data name="Inspect key IDs and fingerprints, download OpenPGP public keys, verify passphrases, or sign release files." xml:space="preserve">
+    <value>ตรวจสอบ ID และลายนิ้วมือของคีย์ ดาวน์โหลดคีย์สาธารณะ OpenPGP ตรวจสอบรหัสผ่าน หรือลงนามในไฟล์ที่เผยแพร่</value>
+  </data>
+  <data name="Key ID (UUID)" xml:space="preserve">
+    <value>รหัสกุญแจ (UUID)</value>
+  </data>
+  <data name="No company signing keys yet" xml:space="preserve">
+    <value>ยังไม่มีคีย์ลงนามของบริษัท</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>ลายเซ็นดิจิทัล OpenPGP</value>
+  </data>
+  <data name="OpenPGP · Argon2id" xml:space="preserve">
+    <value>OpenPGP · Argon2id</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>ลงนาม</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>ทดสอบรหัสผ่าน</value>
+  </data>
+
+</root>

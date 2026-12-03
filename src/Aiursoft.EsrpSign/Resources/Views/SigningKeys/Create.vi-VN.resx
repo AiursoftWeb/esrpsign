@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>Nhãn có thể đọc được bằng người dùng, hiển thị cùng với khóa công khai và dấu vân tay OpenPGP.</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>Sau khi tạo khóa, bạn sẽ được chuyển đến trang Chi tiết của khóa, nơi bạn có thể sao chép ID khóa và ngay lập tức kiểm tra cụm mật khẩu của mình.</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Cụm mật khẩu khóa Argon2</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>Tối thiểu 12 ký tự</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Quay lại Chìa khóa Ký</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>Xác nhận mật khẩu</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Đã sao chép</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>Tạo Khóa Ký Công Ty</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Tạo khóa ký</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>Tạo một cặp khóa ký OpenPGP mới được bảo vệ bằng cả vòng khóa máy chủ và mật khẩu Argon2id của bạn.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Ẩn mật khẩu</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>Cấu hình khóa</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
+    <value>Tên khóa</value>
+  </data>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>Nhập lại chính xác cùng mật khẩu</value>
+  </data>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>Bảo vệ Dữ liệu Máy chủ</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Hiển thị mật khẩu</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>Bao bì đã mã hóa được bọc lại một lần nữa bằng vòng khóa Data Protection của máy chủ này.</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>Mật khẩu không bao giờ được lưu trữ hoặc ghi lại. Chất liệu khóa dạng văn bản thuần túy sẽ được xóa khỏi bộ nhớ ngay sau mỗi thao tác.</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Bảo Vệ Ba Lớp</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>Sử dụng từ 12 đến 256 byte UTF-8. Lưu nó trong trình quản lý mật khẩu của công ty bạn — nó không thể được khôi phục nếu bị mất.</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>Mật khẩu của bạn tạo ra một khóa có chi phí cao, mã hóa khóa riêng OpenPGP trước khi lưu trữ.</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>Giữ mật khẩu bằng không</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>vd. anduinos-release-2026</value>
+  </data>
+
+</root>

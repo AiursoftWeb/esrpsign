@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="All Signing Keys" xml:space="preserve">
+    <value>Alle Signierschlüssel</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2-Schlüsselpassphrase</value>
+  </data>
+  <data name="Back to Key Details" xml:space="preserve">
+    <value>Zurück zu den Schlüsseldetails</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopiert</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopieren</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>.gpg herunterladen</value>
+  </data>
+  <data name="Enter key passphrase" xml:space="preserve">
+    <value>Schlüssel-Passphrase eingeben</value>
+  </data>
+  <data name="File to Sign" xml:space="preserve">
+    <value>Zu signierende Datei</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) for UTF-8 text or a binary artifact." xml:space="preserve">
+    <value>Erstellen Sie eine getrennte OpenPGP-Signatur (.sig) für UTF-8-Text oder ein binäres Artefakt.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Passwort verbergen</value>
+  </data>
+  <data name="Key ID" xml:space="preserve">
+    <value>Schlüssel-ID</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP-Fingerabdruck</value>
+  </data>
+  <data name="Paste checksums, release notes, or manifest text..." xml:space="preserve">
+    <value>Prüfsummen, Release-Notizen oder Manifesttext einfügen...</value>
+  </data>
+  <data name="Selected Signing Key" xml:space="preserve">
+    <value>Ausgewählter Signierschlüssel</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Passwort anzeigen</value>
+  </data>
+  <data name="Sign File &amp; Download .sig" xml:space="preserve">
+    <value>Datei signieren &amp; .sig herunterladen</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Datei signieren (max. 64 MiB)</value>
+  </data>
+  <data name="Sign Text &amp; Download .sig" xml:space="preserve">
+    <value>Text signieren &amp; .sig herunterladen</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Text signieren (bis zu 64 KiB)</value>
+  </data>
+  <data name="Sign with" xml:space="preserve">
+    <value>Signieren mit</value>
+  </data>
+  <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
+    <value>Unterstützt jede Binär- oder Textdatei bis zu 64 MiB. Wird direkt an den OpenPGP-Unterzeichner gestreamt.</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Passphrase testen</value>
+  </data>
+  <data name="Text to Sign" xml:space="preserve">
+    <value>Zu signierender Text</value>
+  </data>
+  <data name="Up to 64 KiB of UTF-8 text. Line endings are normalized to LF before signing." xml:space="preserve">
+    <value>Bis zu 64 KiB UTF-8-Text. Zeilenumbrüche werden vor der Signierung auf LF normalisiert.</value>
+  </data>
+  <data name="Verify Locally" xml:space="preserve">
+    <value>Lokal überprüfen</value>
+  </data>
+
+</root>
