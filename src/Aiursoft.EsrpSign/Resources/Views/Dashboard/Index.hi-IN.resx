@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AI-संचालित अनुवाद</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>आपके खाते से जुड़े सक्रिय Bearer टोकन, जो CI पाइपलाइन और SDK क्लाइंट के लिए हैं।</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>सभी साइनिंग कुंजियाँ</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>सभी निर्भरताएँ स्वचालित रूप से पंजीकृत होती हैं और कंस्ट्रक्टर इंजेक्शन के माध्यम से हमेशा उपलब्ध रहती हैं।</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>बैकग्राउंड जॉब प्रोसेसिंग</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>कुंजियाँ देखें</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>अंतर्निहित उपयोगकर्ता प्रबंधन</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>की बना सकते हैं</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>पासफ्रेज़ साइन और सत्यापित कर सकते हैं</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>साइनिंग की चुनें या बनाएं</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>डॉकर समर्थन के साथ आता है सरल और समान डेप्लॉयमेंट के लिए।</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>पूर्ण Docker समर्थन के साथ आता है, जो सरल, सुसंगत और विश्वसनीय डेप्लॉयमेंट के लिए है।</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>कंपनी साइनिंग कुंजियाँ</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>विस्तृत दस्तावेज़ीकरण</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>सुसंगतता प्रमाणीकरण</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>कॉपी किया गया</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>कॉपी करें</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>ESRP_SIGNING_KEY_ID के लिए इसका Key ID कॉपी करें और इसका Argon2id passphrase सुरक्षित रूप से संग्रहीत करें।</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>पहला साइनिंग की बनाएं</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>व्यक्तिगत API कुंजी बनाएं</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>साइनिंग कुंजी बनाएं</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>व्यक्तिगत API कुंजी बनाएं</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>विवरण</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>यूटीसी में विशेष रूप से विकसित करें जबकि सिस्टम स्वचालित रूप से उपयोगकर्ता के स्थानीय समय क्षेत्र में तारीखों को परिवर्तित और प्रदर्शित करता है।</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>स्वचालित अवतार संपीड़न के साथ एक अंतर्निहित फ़ाइल प्रबंधन प्रणाली की सुविधा प्रदान करता है।</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>फिंगरप्रिंट:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>नियमित कार्यों जैसे साफ़ करना और समन्वयन को एक व्यापक GUI के साथ प्रबंधित करें जो निष्पादन इतिहास और लॉग के निगरानी के लिए उपलब्ध है।</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>एकीकृत फ़ाइल प्रबंधन</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>साइनिंग अनुमति वाले खाते का उपयोग करके ESRP_API_KEY के लिए एक Bearer की जारी करें।</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>कुंजी ID:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>API कुंजियों का प्रबंधन करें</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>कंपनी के OpenPGP साइनिंग कीज़ प्रबंधित करें, पासफ्रेज़ सत्यापित करें, और CI API कीज़ जारी करें।</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>मॉडल्स को डेटा एनोटेशन्स के आधार पर क्लाइंट और सर्वर दोनों तरफ वैधता के लिए जांचा जाता है।</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>एकाधिक डेटाबेस समर्थन</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>अभी तक कोई कंपनी साइनिंग की बनाई नहीं गई है।</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>CI कॉन्फ़िगर करने से पहले, यह सत्यापित करने के लिए की कीवर्ड की विवरण पृष्ठ खोलें कि आपका पासफ्रेज निजी की को अनलॉक करता है।</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>ओपनआईडी कनेक्ट एकीकरण</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>व्यक्तिगत API कुंजियाँ</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>व्यक्तिगत API कुंजियाँ हर हस्ताक्षर अनुरोध पर आपके लाइव रोल अनुमतियों को वारसा में लेती हैं।</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>केवल सार्वजनिक सत्यापन</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>सार्वजनिक कुंजियों को ऑफ़लाइन हस्ताक्षर सत्यापन के लिए कोई भी डाउनलोड कर सकता है।</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>CI के लिए क्विक सेटअप</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>आरबीएसी प्राधिकरण</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>दस्तावेज़ पढ़ें</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>केवल-पठनीय सार्वजनिक पहुँच</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>उत्तरदायी डिज़ाइन</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>किसी भी OpenID Connect प्रदाता के साथ सहज एकीकरण, स्वचालित भूमिका सिंक्रनाइज़ेशन के साथ।</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>हस्ताक्षर</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>साइन इन करें</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>स्वतः CI रिलीज़ साइनिंग के लिए व्यक्तिगत API कुंजियाँ बनाने के लिए साइन इन करें।</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>अपने अधिकारों को देखने, पासफ्रेज़ों का परीक्षण करने, या व्यक्तिगत API कुंजियों का प्रबंधन करने के लिए साइन इन करें।</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>स्मार्ट कॉन्फ़िगरेशन ओवरराइड्स</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>पर्यावरण चर के साथ-साथ डेटाबेस-आधारित सेटिंग्स का समर्थन करता है, जहां पर्यावरण चर को बिना किसी दिक्कत के ओवरराइड करने के लिए स्वचालित प्राथमिकता दी जाती है।</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>पासफ्रेज़ परीक्षण</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>पासफ्रेज़ की जाँच करें</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>नेविगेशन बार उपयोगकर्ता भूमिकाओं और अनुमतियों के आधार पर स्वचालित रूप से समायोजित होता है।</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>यह एक टेम्पलेट प्रोजेक्ट है, जहाँ से हम अपनी यात्रा शुरू करते हैं...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>सभी देखें</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>स्वागत है</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Aiursoft टेम्पलेट क्यों उपयोग करें?</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>आपका साइनिंग एक्सेस</value>
   </data>
 
 </root>

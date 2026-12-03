@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Keys" xml:space="preserve">
+    <value>API ključevi</value>
+  </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API ključ je opozvan.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API ključ je ažuriran.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginacija API ključeva</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Akcije</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktivni ključevi</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Sve</value>
+  </data>
+  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>API ključ nasljeđuje trenutna dopuštenja vašeg računa i pristup za potpisivanje. Pošaljite ga koristeći Authorization: Bearer. Vrijeme isteka bilo kojeg ključa možete prilagoditi (do 100 godina) bez mijenjanja tajnog ključa.</value>
+  </data>
+  <data name="Automate artifact signing with personal API keys" xml:space="preserve">
+    <value>Automatizirajte potpisivanje artefakata s osobnim API ključevima</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Očisti filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Razvrstavanje stupaca</value>
+  </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Kreiraj novi ključ</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Stvorite svoju prvu ključ</value>
+  </data>
+  <data name="Create a personal API key to authenticate CI pipelines, SDK clients, or signing scripts using your current permissions." xml:space="preserve">
+    <value>Izradite osobni API ključ za autentifikaciju CI cijevi, SDK klijenata ili skripti za potpisivanje koristeći svoje trenutne dozvole.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Kreirano</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Uredi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Expired Keys" xml:space="preserve">
+    <value>Istekli ključevi</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Istječe uskoro</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najprije istječe</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtriraj po statusu</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Zadnje korišteno</value>
+  </data>
+  <data name="Manage personal Bearer tokens for automated signing, CI pipelines, and the EsrpSign SDK." xml:space="preserve">
+    <value>Upravljajte osobnim Bearer žetonima za automatsko potpisivanje, CI cijevne linije i EsrpSign SDK.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najviše poziva</value>
+  </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Naziv / Ključ</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nikada</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnovije prvo</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Dalje</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nijedan API ključ ne odgovara vašem trenutnom filtru.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Prethodna</value>
+  </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Nedavno korišteno</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Opozovi</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Pretraži API ključeve</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Pretraži naziv ili prefiks...</value>
+  </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Prikazano {0}-{1} od {2}</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortiranje API ključeva</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Istječe</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Ukupni pozivi</value>
+  </data>
+  <data name="Use" xml:space="preserve">
+    <value>Korištenje</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Vaši API ključevi</value>
+  </data>
+
+</root>

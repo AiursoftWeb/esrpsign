@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>किसी भी व्यक्ति द्वारा कंपनी के साइनिंग की के फिंगरप्रिंट की जाँच की जा सकती है और OpenPGP पब्लिक कीज़ डाउनलोड करके रिलीज़ फ़ाइलों की ऑफ़लाइन सत्यापन किया जा सकता है।</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>कृत्रिम बुद्धिमत्ता अनुवाद</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>द्विभाषी पाठ्यचर्या</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>साइनिंग कुंजियों को ब्राउज़ करें</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>एक बार बनाएं, कहीं भी चलाएं। पूरी तरह से कंटेनरीकृत आर्किटेक्चर।</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>USE_TZ के साथ अंतर्निहित टाइमज़ोन समर्थन</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI और ब्राउज़र साइनिंग</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Checkstyle या इसी तरह का उपकरण आवश्यक है</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>ओपन सोर्स</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>वर्कस्पेस खोलें</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>ओपनआईडी कनेक्ट एकीकरण</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>OpenPGP रिलीज़ साइनिंग सेवा</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>कृषित Docker &amp; K8s कॉन्फ़िगरेशन</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>dev/prod के लिए पूर्व-विन्यस्त पाइपलाइन्स</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>गोपनीय कुंजियाँ (private keys) आपके प्रति-कुंजी Argon2id पासफ्रेज़ (AES-256-GCM) और ASP.NET Core Data Protection के साथ विश्राम अवस्था में (at rest) एन्क्रिप्ट रहती हैं।</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>सार्वजनिक सत्यापन</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>गुणवत्ता गेट</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>आत्मविश्वास के साथ शिफ्ट करें</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>साइन इन करें</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>API कुंजी अनुमतियों, Argon2id पासफ्रेज़ों और डेटा सुरक्षा द्वारा सुरक्षित OpenPGP कुंजियों के साथ कंपनी रिलीज़ को हस्ताक्षरित करें।</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>64 MiB तक के रिलीज़ आर्टिफैक्ट्स को GitLab CI से व्यक्तिगत API कुंजी के साथ साइन करें, या पासफ्रेज़ टेस्ट करें और ब्राउज़र में सीधे साइन करें।</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>सरल और आसान</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>यह एक टेम्पलेट प्रोजेक्ट है, जहाँ से हम वॉयजर की शुरुआत करते हैं...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>तीन-स्तर की सुरक्षा</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>TimeZoneInfo API उपलब्ध है</value>

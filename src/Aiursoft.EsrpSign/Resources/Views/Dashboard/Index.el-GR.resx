@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Μεταφράσεις με Τεχνητή Νοημοσύνη</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>Ενεργά διαβατήρια Bearer συνδεδεμένα στον λογαριασμό σας για γραμμές CI και πελάτες SDK.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>Όλα τα Κλειδιά Υπογραφής</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Όλες οι εξαρτήσεις καταχωρούνται αυτόματα και είναι πάντα διαθέσιμες μέσω της εισαγωγής στον κατασκευαστή.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Επεξεργασία εργασιών στο παρασκήνιο</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>Περιήγηση Κλειδιών</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>Μπορεί να δημιουργεί κλειδιά</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>Μπορεί να υπογράφει &amp; να επαληθεύει φράσεις κλειδιού</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>Επιλέξτε ή δημιουργήστε ένα κλειδί υπογραφής</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Διαθέτει υποστήριξη για Docker για απλοποιημένη και συνεκτική μεταφόρτωση.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Διαθέτει πλήρη υποστήριξη Docker για απλοποιημένες, συνεπείς και αξιόπιστες αναπτύξεις.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Κλειδιά Υπογραφής Εταιρείας</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Πληρέστερη Τεκμηρίωση</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Αντιγράφηκε</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>Αντιγράψτε το Key ID του για το ESRP_SIGNING_KEY_ID και αποθηκεύστε ασφαλώς τη φράση-κλειδί Argon2id του.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>Δημιουργία Πρώτου Κλειδιού Υπογραφής</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>Δημιουργία προσωπικού κλειδιού API</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Δημιουργία Κλειδιού Υπογραφής</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>Δημιουργία προσωπικού κλειδιού API</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Λεπτομέρειες</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει και εμφανίζει αυτόματα τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>Αποτύπωμα:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Διαχείριση επαναλαμβανόμενων εργασιών όπως καθαρισμός και συγχρονισμός με ένα εκτεταμένο GUI για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Ενσωματωμένη Διαχείριση Αρχείων</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>Εκδώστε ένα κλειδί Bearer για το ESRP_API_KEY χρησιμοποιώντας έναν λογαριασμό με άδεια υπογραφής.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>Αναγνωριστικό κλειδιού:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Διαχείριση κλειδιών API</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>Διαχείριση κλειδιών υπογραφής OpenPGP της εταιρείας, επαλήθευση κωδικών πρόσβασης και έκδοση κλειδιών API CI.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Τα μοντέλα ελέγχονται σε επίπεδο πελάτη και εξυπηρετητή βάσει σημειώσεων δεδομένων.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Υποστήριξη Πολλαπλών Βάσεων Δεδομένων</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>Δεν έχουν δημιουργηθεί ακόμη κλειδιά υπογραφής εταιρείας.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>Ανοίξτε τη σελίδα λεπτομερειών του κλειδιού για να επαληθεύσετε ότι η φράση-κλειδί σας αποκλείδωσε το ιδιωτικό κλειδί πριν ρυθμίσετε το CI.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Ενσωμάτωση OpenID Connect</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>Προσωπικά κλειδιά API</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>Τα προσωπικά κλειδιά API κληρονομούν τα δικαιώματα του ενεργού ρόλου σας σε κάθε αίτημα υπογραφής.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>Μόνο δημόσια επαλήθευση</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>Τα δημόσια κλειδιά είναι διαθέσιμα για λήψη από οποιονδήποτε για εκτός σύνδεσης επαλήθευση υπογραφών.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>Γρήγορη ρύθμιση για CI</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Εξουσιοδότηση RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Διαβάστε την τεκμηρίωση</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>Δημόσιος πρόσβαση μόνο ανάγνωσης</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Αποκρισιμό Σχεδιασμό</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Απρόσκοπτη ενσωμάτωση με οποιονδήποτε πάροχο OpenID Connect, με αυτόματο συγχρονισμό ρόλων.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>Σημείωση</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>Συνδεθείτε για να δημιουργήσετε προσωπικά κλειδιά API για αυτόματο υπογραφή εκδόσεων CI.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>Συνδεθείτε για να görüntείτε τα δικαιώματά σας, να δοκιμάσετε συνθηματικά ή να διαχειριστείτε προσωπικά κλειδιά API.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Αντικαταστάσεις Ρυθμίσεων</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Υποστηρίζει και τις δύο μεταβλητές περιβάλλοντος και ρυθμίσεις που βασίζονται σε βάση δεδομένων, με αυτόματη προτεραιότητα προς τις μεταβλητές περιβάλλοντος για ομαλή αντικατάσταση.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Έλεγχος Φράσης Κλειδιού</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>Δοκιμάστε τη φράση κλειδιού</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Η γραμμή πλοήγησης προσαρμόζεται αυτόματα με βάση τους ρόλους και τα δικαιώματα των χρηστών.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Αυτό είναι ένα πρότυπο έργο, από όπου ξεκινάμε το ταξίδι...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>Προβολή όλων</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Καλώς ορίσατε</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Γιατί να χρησιμοποιήσετε το Πρότυπο Aiursoft;</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>Η πρόσβαση υπογραφής σας</value>
   </data>
 
 </root>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Φράση κλειδιού Argon2</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Επιστροφή στις Κλειδιά Υπογραφής</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>Μεταβλητές Περιβάλλοντος CI</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Ρυθμίστε αυτές τις τρεις μεταβλητές στον εκτελεστή CI ή στα μυστικά ανάπτυξης για να υπογράψετε τα παραγώματα με αυτόν τον κλειδί.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Αντιγράφηκε</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Αντιγραφή</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Λήψη Δημόσιου Κλειδιού (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Εισάγετε κωδικό πρόσβασης για δοκιμή</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Δημιουργήστε μια αποκομμένη υπογραφή OpenPGP (.sig) απευθείας στον περιηγητή σας.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Απόκρυψη συνθηματικού</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Λανθασμένη φράση κλειδιού.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>Αναγνωριστικό κλειδιού (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Ταυτότητα Κλειδιού &amp; Δημόσια Επαλήθευση</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Μητάντσια δακτυλιδιού κλειδιών.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Διαχείριση κλειδιών API</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>Δακτυλικό Αποτύπωμα OpenPGP</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Προστασία Δεδομένων</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Η φράση-κλειδί επιβεβαιώθηκε.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>Προσωπικό Bearer κλειδί API από λογαριασμό με άδεια υπογραφής</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Τελικό σημείο API δημόσιου κλειδιού</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>URL λήψης δημόσιου κλειδιού</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Αποθηκεύστε το Key ID παρακάτω και εκτελέστε μια γρήγορη δοκιμή φράσης κωδικού στο δεξί μέρος για να επιβεβαιώσετε την εγγραφή του διαχειριστή κωδικών σας.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Εμφάνιση φράσης κρυφού κλειδιού</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Υπογραφή Αρχείου (έως 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Υπογραφή κειμένου (μέχρι 64 KiB)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Υπογραφή Κειμένου ή Αρχείου</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Συνδεθείτε με έναν εξουσιοδοτημένο λογαριασμό για να δοκιμάσετε φράσεις κλειδιού ή να υπογράψετε εκδόσεις.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Υπογραφή με αυτόν τον κλειδί</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>Δημιουργήθηκε κλειδί υπογραφής.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Έλεγχος φράσης κλειδιού (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Έλεγχος φράσης κλειδιού</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Το κλειδί Argon2id απελευθέρωσε επιτυχώς αυτό το ιδιωτικό κλειδί.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>Ο κωδικός πρόσβασης Argon2id που ορίστηκε κατά τη δημιουργία αυτού του κλειδιού</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>Το ιδιωτικό κλειδί δεν μπόρεσε να αποκλειδωθεί με τη φράση κωδικού που εισήγαγετε.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>Το δακτύλιο κλειδιών Προστασίας Δεδομένων αυτού του διακομιστή δεν μπόρεσε να ξετυλίξει το αποθηκευμένο φάκελο ιδιωτικού κλειδιού.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Τιμή</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Μεταβλητή</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>Επαλήθευση υπογραφής με GnuPG</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Βεβαιωθείτε ότι η φράση-κλειδί σας αποκλειδώνει το περίβλημα Data Protection και Argon2id AES-256-GCM αυτού του κλειδιού. Δεν δημιουργείται υπογραφή και η φράση-κλειδί δεν αποθηκεύεται ή καταγράφεται ποτέ.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Ο λογαριασμός σας δεν έχει άδεια να υπογράφει ή να επαληθεύει ιδιωτικά κλειδιά εταιρειών.</value>
+  </data>
+
+</root>
