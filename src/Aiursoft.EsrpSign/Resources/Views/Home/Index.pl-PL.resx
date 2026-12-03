@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Każdy może sprawdzić odciski palców kluczy podpisowych firmy i pobrać klucze publiczne OpenPGP, aby zweryfikować pliki wydania offline.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Tłumaczenie za pomocą sztucznej inteligencji</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Podwójny język - samouczki</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>Przeglądaj klucze podpisywania</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Zbuduj raz, uruchom gdziekolwiek. Pełna architektura kontenerowa.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Wbudowane wsparcie dla stref czasowych z USE_TZ</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI i podpisywanie w przeglądarce</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Wymagany Checkstyle lub podobny</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Otwarte Źródło</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Otwórz przestrzeń roboczą</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integracja OpenID Connect</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>Usługa podpisywania wydań OpenPGP</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Zoptymalizowana konfiguracja Docker &amp; K8s</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Wstępnie skonfigurowane potoki dla środowisk dev/prod</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Klucze prywatne pozostają zaszyfrowane w spoczynku za pomocą Twojego hasła Argon2id dla każdego klucza (AES-256-GCM) oraz ochrony danych ASP.NET Core.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Weryfikacja publiczna</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Brama jakości</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Przenieś się z pewnością</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Zaloguj się</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>Podpisuj wydania firmy kluczymi OpenPGP chronionymi uprawnieniami kluczy API, hasłami Argon2id i ochroną danych.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Podpisuj artefakty wydania o rozmiarze do 64 MiB z GitLab CI za pomocą osobistego klucza API, testuj hasła i podpisuj bezpośrednio w przeglądarce.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Proste i łatwe</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>To jest projekt szablonowy, od którego rozpoczynamy naszą podróż...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Trójwarstwowa ochrona</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>API TimeZoneInfo jest dostępna</value>

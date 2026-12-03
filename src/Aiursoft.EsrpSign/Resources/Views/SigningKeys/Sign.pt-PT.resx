@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="All Signing Keys" xml:space="preserve">
+    <value>Todas as Chaves de Assinatura</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Palavra-passe da Chave Argon2</value>
+  </data>
+  <data name="Back to Key Details" xml:space="preserve">
+    <value>Voltar aos Detalhes da Chave</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copiado</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>Transferir .gpg</value>
+  </data>
+  <data name="Enter key passphrase" xml:space="preserve">
+    <value>Introduza a frase-passe da chave</value>
+  </data>
+  <data name="File to Sign" xml:space="preserve">
+    <value>Ficheiro para assinar</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) for UTF-8 text or a binary artifact." xml:space="preserve">
+    <value>Gerar uma assinatura OpenPGP separada (.sig) para texto UTF-8 ou um artefato binário.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Ocultar palavra-passe</value>
+  </data>
+  <data name="Key ID" xml:space="preserve">
+    <value>ID da chave</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>Impressão digital OpenPGP</value>
+  </data>
+  <data name="Paste checksums, release notes, or manifest text..." xml:space="preserve">
+    <value>Cole as sumas de verificação, notas de lançamento ou texto do manifesto...</value>
+  </data>
+  <data name="Selected Signing Key" xml:space="preserve">
+    <value>Chave de Assinatura Selecionada</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Mostrar palavra-passe</value>
+  </data>
+  <data name="Sign File &amp; Download .sig" xml:space="preserve">
+    <value>Assinar Ficheiro &amp; Descarregar .sig</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Assinar Ficheiro (até 64 MiB)</value>
+  </data>
+  <data name="Sign Text &amp; Download .sig" xml:space="preserve">
+    <value>Assinar Texto &amp; Descarregar .sig</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Assinar Texto (até 64 KiB)</value>
+  </data>
+  <data name="Sign with" xml:space="preserve">
+    <value>Assinar com</value>
+  </data>
+  <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
+    <value>Suporta qualquer ficheiro binário ou de texto com até 64 MiB. Transmitido diretamente para o signatário OpenPGP.</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Testar palavra-passe</value>
+  </data>
+  <data name="Text to Sign" xml:space="preserve">
+    <value>Texto a assinar</value>
+  </data>
+  <data name="Up to 64 KiB of UTF-8 text. Line endings are normalized to LF before signing." xml:space="preserve">
+    <value>Até 64 KiB de texto UTF-8. As quebras de linha são normalizadas para LF antes da assinatura.</value>
+  </data>
+  <data name="Verify Locally" xml:space="preserve">
+    <value>Verificar localmente</value>
+  </data>
+
+</root>

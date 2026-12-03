@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Passphrase da Chave Argon2</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Voltar para Chaves de Assinatura</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>Variáveis de Ambiente de CI</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Configure estas três variáveis no seu runner de CI ou nos segredos de implantação para assinar artefatos com esta chave.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copiado</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Criado</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Baixar Chave Pública (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Digite a frase-senha para testar</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Gere uma assinatura OpenPGP separada (.sig) diretamente no seu navegador.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Ocultar senha</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Senha incorreta.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>ID da Chave (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Identidade da Chave e Verificação Pública</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Incompatibilidade da chave de anel.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Gerenciar Chaves de API</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP Fingerprint</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Proteção de Dados</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Frase-senha verificada.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>Chave de API Bearer pessoal de uma conta com permissão de assinatura</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Endpoint da API da Chave Pública</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>URL de Download da Chave Pública</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Salve o Key ID abaixo e execute um teste rápido de passphrase à direita para confirmar a entrada do seu gerenciador de senhas.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Mostrar senha</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Assinar Arquivo (até 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Entrar</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Assinar Texto (até 64 KiB)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Assinar Texto ou Arquivo</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Entre com uma conta autorizada para testar frases-senha ou assinar releases.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Assinar com Esta Chave</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>Chave de assinatura criada.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Testar Passphrase da Chave (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Testar Frase-Senha</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>A chave Argon2id desbloqueou com sucesso esta chave privada.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>A passphrase Argon2id definida ao criar esta chave</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>A chave privada não pôde ser desbloqueada com a frase-senha que você inseriu.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>O anel de chaves de Proteção de Dados deste servidor não pôde descompactar o envelope da chave privada armazenada.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Variável</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>Verificar uma Assinatura com GnuPG</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Verifique se sua frase-senha desbloqueia o envelope de Data Protection e Argon2id AES-256-GCM desta chave. Nenhuma assinatura é gerada e a frase-senha nunca é armazenada ou registrada.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Sua conta não tem permissão para assinar com ou verificar chaves privadas da empresa.</value>
+  </data>
+
+</root>

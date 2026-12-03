@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2-sleutelwachtwoord</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Terug naar ondertekeningsleutels</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>CI-omgevingsvariabelen</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Configureer deze drie variabelen in uw CI-runner of deployment secrets om artefacten te ondertekenen met deze sleutel.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Gekopieerd</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Aangemaakt</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Openbare sleutel downloaden (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Voer wachtwoordzin in om te testen</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Genereer een losse OpenPGP-handtekening (.sig) direct in uw browser.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Wachtwoord verbergen</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Onjuist wachtwoord.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>Sleutel-ID (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Tekeningsleutelidentiteit &amp; openbare verificatie</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Sleutelringonovereenkomst.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>API-sleutels beheren</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP vingerafdruk</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Data Protection</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Wachtwoordzin geverifieerd.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>Persoonlijke Bearer-API-sleutel van een account met ondertekenrechten</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Openbare sleutel-API-eindpunt</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>Openbare sleutel-download-URL</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Sla de Key ID hieronder op en voer een snelle passfrasetest uit aan de rechterkant om te controleren of de invoer in uw wachtwoordbeheerder correct is.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Wachtwoord tonen</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Onderteken bestand (max. 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Inloggen</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Tekst ondertekenen (max. 64 KiB)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Tekst of bestand ondertekenen</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Meld u aan met een geautoriseerd account om wachtwoorden te testen of releases te ondertekenen.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Onderteken met deze sleutel</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>Ondertekeningsleutel aangemaakt.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Testen van sleutelwachtwoord (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Testen wachtwoordzin</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>De Argon2id-sleutel heeft deze privésleutel succesvol ontgrendeld.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>Het Argon2id-wachtwoord dat is ingesteld bij het aanmaken van deze sleutel</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>De privésleutel kon niet worden ontgrendeld met de door u ingevoerde wachtwoordzin.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>De Data Protection-sleutelring van deze server kon de opgeslagen envelop met de privésleutel niet ontleden.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Waarde</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Variabele</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>Verifieer een handtekening met GnuPG</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Verifieer dat uw wachtwoord de Data Protection- en Argon2id AES-256-GCM-omhulseling van deze sleutel ontgrendelt. Er wordt geen handtekening gegenereerd en het wachtwoord wordt nooit opgeslagen of geregistreerd.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Uw account heeft geen toestemming om met bedrijfsprivésleutels te tekenen of te verifiëren.</value>
+  </data>
+
+</root>

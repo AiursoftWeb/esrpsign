@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Company Signing Keys" xml:space="preserve">
+    <value>مفاتيح توقيع الشركة</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>تم النسخ</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>إنشاء مفتاح التوقيع</value>
+  </data>
+  <data name="Create your first company OpenPGP key to start signing releases and publishing verifiable public keys." xml:space="preserve">
+    <value>أنشئ مفتاح OpenPGP الأول للشركة لبدء توقيع الإصدارات ونشر المفاتيح العامة القابلة للتحقق.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>أُنشئ</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>التفاصيل</value>
+  </data>
+  <data name="Download .gpg" xml:space="preserve">
+    <value>تنزيل ‎.gpg</value>
+  </data>
+  <data name="Inspect key IDs and fingerprints, download OpenPGP public keys, verify passphrases, or sign release files." xml:space="preserve">
+    <value>فحص معرّفات المفاتيح والبصمات، وتحميل مفاتيح OpenPGP العامة، والتحقق من العبارات السرية، أو توقيع ملفات الإصدار.</value>
+  </data>
+  <data name="Key ID (UUID)" xml:space="preserve">
+    <value>معرّف المفتاح (UUID)</value>
+  </data>
+  <data name="No company signing keys yet" xml:space="preserve">
+    <value>لا توجد مفاتيح توقيع للشركة بعد</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>بصمة OpenPGP</value>
+  </data>
+  <data name="OpenPGP · Argon2id" xml:space="preserve">
+    <value>OpenPGP · Argon2id</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>توقيع</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>اختبار العبارة السرية</value>
+  </data>
+
+</root>
