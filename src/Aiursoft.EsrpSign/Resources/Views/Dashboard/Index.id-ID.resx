@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Terjemahan Berbasis AI</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>Token Bearer aktif yang terikat ke akun Anda untuk pipeline CI dan klien SDK.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>Semua Kunci Penandatanganan</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Semua dependensi terdaftar secara otomatis dan selalu tersedia melalui constructor injection.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Pemrosesan Tugas Latar Belakang</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>Jelajahi Kunci</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Manajemen Pengguna Bawaan</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>Buat Kunci</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>Dapat Menandatangani &amp; Memverifikasi Passphrase</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>Pilih atau buat kunci penandatanganan</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Dilengkapi dengan dukungan Docker penuh untuk penyebaran yang disederhanakan, konsisten, dan andal.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Kunci Penandatanganan Perusahaan</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Dokumentasi Komprehensif</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Validasi Konsistensi</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Disalin</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>Salin Key ID-nya untuk ESRP_SIGNING_KEY_ID dan simpan passphrase Argon2id-nya dengan aman.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>Buat Kunci Penandatanganan Pertama</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>Buat Kunci API Pribadi</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Buat Kunci Penandatanganan</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>Buat kunci API pribadi</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Detail</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Kembangkan secara eksklusif dalam UTC sementara sistem secara otomatis mengonversi dan menampilkan tanggal dalam zona waktu lokal pengguna.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Fitur sistem manajemen file bawaan dengan kompresi avatar otomatis.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>Sidik Jari:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Kelola pekerjaan berulang seperti pembersihan dan sinkronisasi dengan antarmuka grafis komprehensif untuk memantau riwayat eksekusi dan log.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Manajemen File Terintegrasi</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>Terbitkan kunci Bearer untuk ESRP_API_KEY menggunakan akun dengan izin penandatanganan.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>ID Kunci:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Kelola Kunci API</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>Kelola kunci penandatanganan OpenPGP perusahaan, verifikasi frasa sandi, dan terbitkan kunci API CI.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Model divalidasi di sisi klien dan server berdasarkan anotasi data.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Dukungan Banyak Basis Data</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>Belum ada kunci penandatanganan perusahaan yang dibuat.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>Buka halaman detail kunci untuk memverifikasi bahwa frasa sandi Anda membuka kunci privat sebelum mengonfigurasi CI.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integrasi OpenID Connect</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>Kunci API Pribadi</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>Kunci API pribadi mewarisi izin peran aktif Anda pada setiap permintaan penandatanganan.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>Hanya Verifikasi Publik</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>Kunci publik dapat diunduh oleh siapa pun untuk verifikasi tanda tangan secara offline.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>Pengaturan Cepat untuk CI</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Otorisasi RBAC</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Baca dokumen</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>Akses Publik Saja-Baca</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Desain Responsif</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Terintegrasi dengan mulus bersama penyedia OpenID Connect apa pun, dengan sinkronisasi peran otomatis.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>Tanda Tangan</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>Masuk untuk membuat kunci API pribadi untuk penandatanganan rilis CI otomatis.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>Masuk untuk melihat izin Anda, menguji frasa sandi, atau mengelola kunci API pribadi.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Penggantian Konfigurasi Cerdas</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Mendukung variabel lingkungan dan pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Uji Frasa Sandi</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>Uji frasa sandi</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Bilah navigasi secara otomatis menyesuaikan berdasarkan peran dan izin pengguna.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Ini adalah proyek templat, di mana kita memulai perjalanan...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>Lihat Semua</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Selamat datang</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Menggunakan Template Aiursoft?</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>Akses Penandatanganan Anda</value>
   </data>
 
 </root>

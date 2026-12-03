@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
+    <value>Et menneskelæsbart etiket vist ved siden af den offentlige nøgle og OpenPGP-fingeraftrykket.</value>
+  </data>
+  <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
+    <value>Efter at have oprettet nøglen, bliver du ført til dens detaljeside, hvor du kan kopiere nøgle-ID&apos;et og straks teste din adgangskode.</value>
+  </data>
+  <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2-nøgleadgangskode</value>
+  </data>
+  <data name="Argon2id + AES-256-GCM" xml:space="preserve">
+    <value>Argon2id + AES-256-GCM</value>
+  </data>
+  <data name="At least 12 characters" xml:space="preserve">
+    <value>Mindst 12 tegn</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Tilbage til signeringsnøgler</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="Confirm Passphrase" xml:space="preserve">
+    <value>Bekræft adgangsfrase</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopieret</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>Opret selskabets underskrivsnøgle</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Opret signeringsnøgle</value>
+  </data>
+  <data name="Generate a new OpenPGP signing key pair protected by both the server key ring and your Argon2id passphrase." xml:space="preserve">
+    <value>Generér et nyt OpenPGP-signeringsnøglepar beskyttet af både serverens nøglering og din Argon2id-kodeord.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Skjul adgangskode</value>
+  </data>
+  <data name="Key Configuration" xml:space="preserve">
+    <value>Nøglekonfiguration</value>
+  </data>
+  <data name="Key Name" xml:space="preserve">
+    <value>Nøglenavn</value>
+  </data>
+  <data name="Re-enter the exact same passphrase" xml:space="preserve">
+    <value>Indtast den samme nøglesætning igen</value>
+  </data>
+  <data name="Server Data Protection" xml:space="preserve">
+    <value>Serverdatabeskyttelse</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Vis adgangsord</value>
+  </data>
+  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+    <value>Den krypterede konvolut indkapsles igen af denne servers Data Protection-nøglering.</value>
+  </data>
+  <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
+    <value>Adgangskoden gemmes eller logges aldrig. Nøglemateriale i ren tekst slettes fra hukommelsen straks efter hver operation.</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Tredobbelt beskyttelse</value>
+  </data>
+  <data name="Use 12 to 256 UTF-8 bytes. Store it in your company password manager — it cannot be recovered if lost." xml:space="preserve">
+    <value>Brug 12 til 256 UTF-8-byte. Gem det i jeres firmaets adgangskodehåndtering — det kan ikke gendannes, hvis det glemmes.</value>
+  </data>
+  <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
+    <value>Din adgangskode afleder en højomkostningsnøgle, der krypterer den private OpenPGP-nøgle, før den gemmes.</value>
+  </data>
+  <data name="Zero Passphrase Retention" xml:space="preserve">
+    <value>Nul opbevaring af adgangskode</value>
+  </data>
+  <data name="e.g. anduinos-release-2026" xml:space="preserve">
+    <value>f.eks. anduinos-release-2026</value>
+  </data>
+
+</root>

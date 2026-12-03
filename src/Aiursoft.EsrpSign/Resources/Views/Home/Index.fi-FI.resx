@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Kuka tahansa voi tarkastella yrityksen allekirjoitustekstien sormenjälkiä ja ladata OpenPGP-julkiset avaimet julkaisutiedostojen todentamiseen offline-tilassa.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Tekoälykäännös</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Kaksikieliset oppaat</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>Selaa allekirjoitustavuja</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Rakenna kerran, suorita missä tahansa. Täysin säiliöön paketoidu arkkitehtuuri.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Sisäänrakennettu aikavyöhyketuki USE_TZ:n kanssa</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI &amp; selaimen allekirjoitus</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Tarkistus tai vastaava tarvitaan</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Avoin lähdekoodi</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Avaa työtila</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect -integraatio</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>OpenPGP-julkaisujen allekirjoituspalvelu</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Optimoitu Docker &amp; K8s-konfiguraatio</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Ennalta määritellyt putket kehitys- ja tuotantoympäristöihin</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Yksityisavaimet pysyvät salattuina levossa Argon2id-salasanallasi avaimetta kohti (AES-256-GCM) ja ASP.NET Core Data Protection -suojauksella.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Julkinen varmentaminen</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Laatuportti</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Siirry luottavasti</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Kirjaudu</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>Allekirjoita yrityksen julkaisut OpenPGP-avaimilla, jotka on suojattu API-avainoikeuksilla, Argon2id-salasanoin ja tietosuojalla.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Alleksi julkaisutiedostoja, joiden koko on enintään 64 MiB, GitLab CI:stä henkilökohtaisella API-avaimella, tai testaa salasanoja ja allekirjoita suoraan selaimessa.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Yksinkertainen &amp; helppo</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Tämä on malliprojekti, josta aloitamme matkan...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Kolmikerroksinen suojaus</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>TimeZoneInfo API käytettävissä</value>

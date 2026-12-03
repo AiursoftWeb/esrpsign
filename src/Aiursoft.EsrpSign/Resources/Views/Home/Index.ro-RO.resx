@@ -69,6 +69,9 @@
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
   </data>
+  <data name="Anyone can inspect company signing key fingerprints and download OpenPGP public keys to verify release files offline." xml:space="preserve">
+    <value>Oricine poate verifica amprentele cheilor de semnare ale companiei și descărca cheile publice OpenPGP pentru a verifica fișierele de eliberare offline.</value>
+  </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
     <value>Traducere prin Inteligență Artificială</value>
   </data>
@@ -123,6 +126,9 @@
   <data name="Bilingual Tutorials" xml:space="preserve">
     <value>Tutoriale bilingve</value>
   </data>
+  <data name="Browse Signing Keys" xml:space="preserve">
+    <value>Răsfoiește cheile de semnare</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Construiți o dată, rulați oriunde. Arhitectură complet containerizată.</value>
   </data>
@@ -173,6 +179,9 @@
   </data>
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Suport integrat pentru fus orar cu USE_TZ</value>
+  </data>
+  <data name="CI &amp; Browser Signing" xml:space="preserve">
+    <value>CI &amp; Semnare în browser</value>
   </data>
   <data name="Checkstyle or similar needed" xml:space="preserve">
     <value>Se necesită Checkstyle sau similar</value>
@@ -576,8 +585,14 @@
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
   </data>
+  <data name="Open Workspace" xml:space="preserve">
+    <value>Deschide spațiul de lucru</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>Integrare OpenID Connect</value>
+  </data>
+  <data name="OpenPGP Release Signing Service" xml:space="preserve">
+    <value>Serviciu de semnare a versiunilor OpenPGP</value>
   </data>
   <data name="Optimized Docker &amp; K8s config" xml:space="preserve">
     <value>Configurație Docker &amp; K8s optimizată</value>
@@ -602,6 +617,12 @@
   </data>
   <data name="Pre-configured pipelines for dev/prod" xml:space="preserve">
     <value>Pipelines preconfigurate pentru dev/prod</value>
+  </data>
+  <data name="Private keys stay encrypted at rest with your per-key Argon2id passphrase (AES-256-GCM) and ASP.NET Core Data Protection." xml:space="preserve">
+    <value>Cheile private rămân criptate în repaus cu parola Argon2id specifică fiecărei chei (AES-256-GCM) și cu protecția datelor ASP.NET Core.</value>
+  </data>
+  <data name="Public Verification" xml:space="preserve">
+    <value>Verificare publică</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
     <value>Portocală de Calitate</value>
@@ -644,6 +665,15 @@
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Mutați cu încredere</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="Sign company releases with OpenPGP keys protected by API key permissions, Argon2id passphrases, and Data Protection." xml:space="preserve">
+    <value>Semnați lansările companiei cu chei OpenPGP protejate prin permisiuni de chei API, parole Argon2id și protecția datelor.</value>
+  </data>
+  <data name="Sign release artifacts up to 64 MiB from GitLab CI with a personal API key, or test passphrases and sign directly in the browser." xml:space="preserve">
+    <value>Semnați artefactele de lansare de până la 64 MiB din GitLab CI cu o cheie API personală, sau testați frazele de parolă și semnați direct în browser.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Simplu &amp; Ușor</value>
@@ -737,6 +767,9 @@
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Acesta este un proiect tipic, de unde începem călătoria...</value>
+  </data>
+  <data name="Three-Layer Protection" xml:space="preserve">
+    <value>Protecție în trei straturi</value>
   </data>
   <data name="TimeZoneInfo API available" xml:space="preserve">
     <value>API TimeZoneInfo disponibilă</value>

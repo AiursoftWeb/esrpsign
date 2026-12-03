@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Yapay Zeka Destekli Çeviriler</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>Hesabınıza bağlı, CI hatları ve SDK istemcileri için kullanılan etkin Bearer jetonları.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>Tüm İmzalama Anahtarları</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tüm bağımlılıklar otomatik olarak kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Arka Plan İşlem İşleme</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>Anahtarları Görüntüle</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Dahili Kullanıcı Yönetimi</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>Anahtar Oluşturabilir</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>Parolaları İmzalama ve Doğrulama</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>Bir imzalama anahtarı seçin veya oluşturun</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Docker desteğiyle gelir, basitleştirilmiş ve tutarlı dağıtımlar için.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Basitleştirilmiş, tutarlı ve güvenilir dağıtımlar için tam Docker desteği ile birlikte gelir.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Şirket İmzalama Anahtarları</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Kapsamlı Dokümantasyon</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Tutarlılık Doğrulaması</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopyalandı</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>ESRP_SIGNING_KEY_ID için Anahtar Kimliğini kopyalayın ve Argon2id parolasını güvenli bir şekilde saklayın.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>İlk İmzalama Anahtarını Oluştur</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>Kişisel API Anahtarı Oluştur</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>İmzalama Anahtarı Oluştur</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>Kişisel bir API anahtarı oluşturun</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Detaylar</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>UTC&apos;de yalnızca geliştirin, sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Otomatik avatar sıkıştırmalı yerleşik bir dosya yönetim sistemi içerir.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>Parmak İzi:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Temizlik ve senkronizasyon gibi tekrar eden görevleri, yürütme geçmişi ve günlükleri izlemek için kapsamlı bir GUI ile yönetin.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Entegre Dosya Yönetimi</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>İmzalama yetkisine sahip bir hesap kullanarak ESRP_API_KEY için bir Bearer anahtarı oluşturun.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>Anahtar Kimliği:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>API Anahtarlarını Yönet</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>Şirket OpenPGP imzalama anahtarlarını yönetin, parola doğrulaması yapın ve CI API anahtarları oluşturun.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modeller, veri eklemelerine dayalı olarak hem istemci hem de sunucu tarafında doğrulanır.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Çoklu Veritabanı Desteği</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>Henüz şirket imzalama anahtarı oluşturulmadı.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>CI yapılandırmasından önce şifrenizin özel anahtarı açtığını doğrulamak için anahtarın ayrıntılar sayfasını açın.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect Entegrasyonu</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>Kişisel API Anahtarları</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>Kişisel API anahtarları, her imzalama isteğinde canlı rol yetkilerinizi devralır.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>Yalnızca Halka Açık Doğrulama</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>Herkese açık anahtarlar, çevrimdışı imza doğrulaması için herkes tarafından indirilebilir.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>CI için Hızlı Kurulum</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC Yetkilendirmesi</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Belgeyi okuyun</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>Salt Okunur Genel Erişim</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Duyarlı Tasarım</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Herhangi bir OpenID Connect sağlayıcısıyla sorunsuz entegre olun, otomatik rol senkronizasyonu ile.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>İmza</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Giriş Yap</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>Otomatik CI sürüm imzalama için kişisel API anahtarları oluşturmak oturum açın.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>Yetkilerinizi görüntülemek, parolaları test etmek veya kişisel API anahtarlarınızı yönetmek için oturum açın.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Akıllı Yapılandırma Geçersiz Kılma</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Ortam değişkenleri ve veritabanı destekli ayarlar destekler, sorunsuz geçişler için otomatik olarak ortam değişkenlerine öncelik verilir.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Parola Testi</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>Parola öbeğini test edin</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Gezinme çubuğu, kullanıcı rollerine ve izinlerine göre otomatik olarak ayarlanır.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Bu bir şablon projedir, yolculuğa buradan başlıyoruz...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>Tümünü Görüntüle</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Hoş Geldiniz</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Neden Aiursoft Template Kullanmalısınız?</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>İmzalama Erişiminiz</value>
   </data>
 
 </root>
