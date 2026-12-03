@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>رموز Bearer النشطة المرتبطة بحسابك لخطوط CI وعملاء SDK.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>جميع مفاتيح التوقيع</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>يتم تسجيل جميع التبعيات تلقائيًا وهي متاحة دائمًا عبر حقن المُنشئ.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>معالجة المهام الخلفية</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>تصفح المفاتيح</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>إدارة المستخدمين المدمجة</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>يمكن إنشاء المفاتيح</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>يمكن التوقيع والتحقق من العبارات السرية</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>اختر أو أنشئ مفتاح توقيع</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>يأتي مع دعم دوكير لDeployment مبسطة وموحدة.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>يأتي مع دعم كامل لـ Docker لنشر مبسط، متسق، وموثوق.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>مفاتيح التوقيع الخاصة بالشركة</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>توثيق شامل</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>التحقق من الاتساق</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>تم النسخ</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>انسخ معرف المفتاح الخاص به لـ ESRP_SIGNING_KEY_ID واحفظ كلمة المرور الخاصة بـ Argon2id بأمان.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>إنشاء مفتاح التوقيع الأول</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>إنشاء مفتاح API شخصي</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>إنشاء مفتاح التوقيع</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>إنشاء مفتاح API شخصي</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>التفاصيل</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>طور بشكل حصري باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل وتظهر التواريخ بالتوقيت المحلي للمستخدم.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>يتميز بنظام مدمج لإدارة الملفات مع ضغط تلقائي للصور الشخصية.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>البصمة:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>قم بإدارة المهام المتكررة مثل التنظيف والمزامنة باستخدام واجهة رسومية شاملة لمراقبة سجلات تاريخ التنفيذ والسجلات.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>إدارة الملفات المتكاملة</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>أنشئ مفتاح Bearer لـ ESRP_API_KEY باستخدام حساب يملك إذن التوقيع.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>معرّف المفتاح:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>إدارة مفاتيح API</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>إدارة مفاتيح توقيع OpenPGP للشركة، والتحقق من العبارات السرية، وإصدار مفاتيح واجهة CI API.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>تتم مصادقة النماذج على الطرفين العميل والخادم بناءً على ملاحظات البيانات.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>دعم قواعد بيانات متعددة</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>لم يتم إنشاء مفاتيح توقيع الشركة بعد.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>افتح صفحة تفاصيل المفتاح للتأكد من أن عبارة المرور الخاصة بك تفك تشفير المفتاح الخاص قبل تكوين CI.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>دمج OpenID Connect</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>مفاتيح API الشخصية</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>ترث مفاتيح API الشخصية صلاحيات دورك النشطة في كل طلب توقيع.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>التحقق العام فقط</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>يمكن لأي شخص تنزيل المفاتيح العامة للتحقق من التواقيع دون اتصال.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>الإعداد السريع لـ CI</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>الترخيص القائم على الأدوار (RBAC)</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>اقرأ المستند</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>وصول عام للقراءة فقط</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>التكامل السلس مع أي موفر OpenID Connect، مع مزامنة تلقائية للأدوار.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>توقيع</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>سجّل الدخول لإنشاء مفاتيح API شخصية لتوقيع إصدارات CI الآلية.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>سجّل الدخول لعرض صلاحياتك، واختبار العبارات السرية، أو إدارة مفاتيح API الشخصية.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>الإعادة تعيين الإعدادات الذكية</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>يدعم متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>اختبار العبارة السرية</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>اختبار العبارة السرية</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>يتم تعديل شريط التنقل تلقائيًا بناءً على أدوار المستخدمين والأذونات.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>هذا مشروع قالب، حيث نبدأ رحلة المستكشف...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>عرض الكل</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>مرحباً</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>لماذا نستخدم قالب Aiursoft؟</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>صلاحيات التوقيع الخاصة بك</value>
   </data>
 
 </root>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Argon2 Key Passphrase" xml:space="preserve">
+    <value>Argon2-nyckelns lösenfras</value>
+  </data>
+  <data name="Back to Signing Keys" xml:space="preserve">
+    <value>Tillbaka till signaturnycklar</value>
+  </data>
+  <data name="CI Environment Variables" xml:space="preserve">
+    <value>CI-miljövariabler</value>
+  </data>
+  <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
+    <value>Konfigurera dessa tre variabler i din CI-runner eller dina deployment-sekret för att signera artefakter med denna nyckel.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Kopierad</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiera</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Skapad</value>
+  </data>
+  <data name="Download Public Key (.gpg)" xml:space="preserve">
+    <value>Ladda ner publick nyckel (.gpg)</value>
+  </data>
+  <data name="Enter passphrase to test" xml:space="preserve">
+    <value>Ange lösenfras för att testa</value>
+  </data>
+  <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
+    <value>Generera en separat OpenPGP-signatur (.sig) direkt i din webbläsare.</value>
+  </data>
+  <data name="Hide passphrase" xml:space="preserve">
+    <value>Dölj lösenfras</value>
+  </data>
+  <data name="Incorrect passphrase." xml:space="preserve">
+    <value>Fel lösenfras.</value>
+  </data>
+  <data name="Key ID (ESRP_SIGNING_KEY_ID)" xml:space="preserve">
+    <value>Nyckel-ID (ESRP_SIGNING_KEY_ID)</value>
+  </data>
+  <data name="Key Identity &amp; Public Verification" xml:space="preserve">
+    <value>Nyckelidentitet &amp; offentlig verifiering</value>
+  </data>
+  <data name="Key ring mismatch." xml:space="preserve">
+    <value>Nyckelringen stämmer inte överens.</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>Hantera API-nycklar</value>
+  </data>
+  <data name="OpenPGP Fingerprint" xml:space="preserve">
+    <value>OpenPGP-fingeravtryck</value>
+  </data>
+  <data name="OpenPGP · Argon2id + Data Protection" xml:space="preserve">
+    <value>OpenPGP · Argon2id + Dataskydd</value>
+  </data>
+  <data name="Passphrase verified." xml:space="preserve">
+    <value>Lösenfras verifierad.</value>
+  </data>
+  <data name="Personal Bearer API key from an account with signing permission" xml:space="preserve">
+    <value>Personlig Bearer-API-nyckel från ett konto med signaturbehörighet</value>
+  </data>
+  <data name="Public Key API Endpoint" xml:space="preserve">
+    <value>Publik nyckel API-slutpunkt</value>
+  </data>
+  <data name="Public Key Download URL" xml:space="preserve">
+    <value>Publik nyckel – nedladdnings-URL</value>
+  </data>
+  <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
+    <value>Spara nyckel-ID:t nedan och kör en snabb lösenfrasetest till höger för att bekräfta posten i din lösenordshanterare.</value>
+  </data>
+  <data name="Show passphrase" xml:space="preserve">
+    <value>Visa lösenfras</value>
+  </data>
+  <data name="Sign File (up to 64 MiB)" xml:space="preserve">
+    <value>Signera fil (upp till 64 MiB)</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Logga in</value>
+  </data>
+  <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
+    <value>Signera text (upp till 64 KiB)</value>
+  </data>
+  <data name="Sign Text or File" xml:space="preserve">
+    <value>Signera text eller fil</value>
+  </data>
+  <data name="Sign in with an authorized account to test passphrases or sign releases." xml:space="preserve">
+    <value>Logga in med ett auktoriserat konto för att testa lösenfraser eller signera utgåvor.</value>
+  </data>
+  <data name="Sign with This Key" xml:space="preserve">
+    <value>Signera med denna nyckel</value>
+  </data>
+  <data name="Signing key created." xml:space="preserve">
+    <value>Signeringsnyckel skapad.</value>
+  </data>
+  <data name="Test Key Passphrase (Argon2)" xml:space="preserve">
+    <value>Testa nyckelns lösenfras (Argon2)</value>
+  </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Testa lösenfras</value>
+  </data>
+  <data name="The Argon2id key successfully unlocked this private key." xml:space="preserve">
+    <value>Argon2id-nyckeln lade framgångsrikt upp denna privata nyckel.</value>
+  </data>
+  <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
+    <value>Argon2id-lösenfrasen som sattes när denna nyckel skapades</value>
+  </data>
+  <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
+    <value>Den privata nyckeln kunde inte låsas upp med det lösenord du angav.</value>
+  </data>
+  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>Denna servers dataskyddsningsnyckelring kunde inte upplåsa den lagrade privata nyckelomslaget.</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Värde</value>
+  </data>
+  <data name="Variable" xml:space="preserve">
+    <value>Variabel</value>
+  </data>
+  <data name="Verify a Signature with GnuPG" xml:space="preserve">
+    <value>Verifiera en signatur med GnuPG</value>
+  </data>
+  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>Verifiera att ditt lösenord låser upp denna nyckels Data Protection- och Argon2id AES-256-GCM-omhölje. Ingen signatur genereras och lösenordet lagras eller loggas aldrig.</value>
+  </data>
+  <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
+    <value>Ditt konto har inte behörighet att signera med eller verifiera företagets privata nycklar.</value>
+  </data>
+
+</root>

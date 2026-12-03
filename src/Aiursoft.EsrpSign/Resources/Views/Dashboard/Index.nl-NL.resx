@@ -39,6 +39,12 @@
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>AI-gestuurde vertalingen</value>
   </data>
+  <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
+    <value>Actieve Bearer-tokens gekoppeld aan uw account voor CI-pipelines en SDK-clients.</value>
+  </data>
+  <data name="All Signing Keys" xml:space="preserve">
+    <value>Alle ondertekenings sleutels</value>
+  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle afhankelijkheden worden automatisch geregistreerd en zijn altijd beschikbaar via constructorinjectie.</value>
   </data>
@@ -60,8 +66,20 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Achtergrondtaakverwerking</value>
   </data>
+  <data name="Browse Keys" xml:space="preserve">
+    <value>Sleutels weergeven</value>
+  </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ingebouwd gebruikersbeheer</value>
+  </data>
+  <data name="Can Create Keys" xml:space="preserve">
+    <value>Kan sleutels maken</value>
+  </data>
+  <data name="Can Sign &amp; Verify Passphrases" xml:space="preserve">
+    <value>Kan passfrases ondertekenen &amp; verifiëren</value>
+  </data>
+  <data name="Choose or create a signing key" xml:space="preserve">
+    <value>Kies of maak een ondertekenings sleutel</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
     <value>Kom met Docker-ondersteuning voor vereenvoudigde en consistente implementaties.</value>
@@ -69,11 +87,38 @@
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Biedt volledige Docker-ondersteuning voor vereenvoudigde, consistente en betrouwbare implementaties.</value>
   </data>
+  <data name="Company Signing Keys" xml:space="preserve">
+    <value>Ondertekeningsleutels van het bedrijf</value>
+  </data>
   <data name="Comprehensive Documentation" xml:space="preserve">
     <value>Uitgebreide documentatie</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Consistentievalidatie</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Gekopieerd</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Copy its Key ID for ESRP_SIGNING_KEY_ID and store its Argon2id passphrase safely." xml:space="preserve">
+    <value>Kopieer de Key ID voor ESRP_SIGNING_KEY_ID en bewaar de Argon2id-wachtwoordzin veilig.</value>
+  </data>
+  <data name="Create First Signing Key" xml:space="preserve">
+    <value>Eerste ondertekeningsleutel maken</value>
+  </data>
+  <data name="Create Personal API Key" xml:space="preserve">
+    <value>Persoonlijke API-sleutel maken</value>
+  </data>
+  <data name="Create Signing Key" xml:space="preserve">
+    <value>Ondertekeningsleutel maken</value>
+  </data>
+  <data name="Create a personal API key" xml:space="preserve">
+    <value>Maak een persoonlijke API-sleutel</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Ontwikkel uitsluitend in UTC terwijl het systeem data automatisch converteert en weergeeft in de lokale tijdzone van de gebruiker.</value>
@@ -102,6 +147,9 @@
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Beschikt over een ingebouwd bestandsbeheersysteem met automatische avatarcompressie.</value>
   </data>
+  <data name="Fingerprint:" xml:space="preserve">
+    <value>Vingerafdruk:</value>
+  </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
     <value>Verwerk herhalende taken zoals opschonen en synchronisatie met een uitgebreide GUI voor het bewaken van uitvoeringsgeschiedenis en logbestanden.</value>
   </data>
@@ -114,6 +162,18 @@
   <data name="Integrated File Management" xml:space="preserve">
     <value>Geïntegreerd Bestandsbeheer</value>
   </data>
+  <data name="Issue a Bearer key for ESRP_API_KEY using an account with signing permission." xml:space="preserve">
+    <value>Genereer een Bearer-sleutel voor ESRP_API_KEY met een account met tekenrechten.</value>
+  </data>
+  <data name="Key ID:" xml:space="preserve">
+    <value>Sleutel-ID:</value>
+  </data>
+  <data name="Manage API Keys" xml:space="preserve">
+    <value>API-sleutels beheren</value>
+  </data>
+  <data name="Manage company OpenPGP signing keys, verify passphrases, and issue CI API keys." xml:space="preserve">
+    <value>Beheer OpenPGP-handtekeningssleutels van het bedrijf, verifieer wachtwoorden en stel CI-API-sleutels uit.</value>
+  </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Modellen worden gevalideerd aan zowel de client- als de serverside op basis van dataannotaties.</value>
   </data>
@@ -123,14 +183,38 @@
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Ondersteuning voor meerdere databases</value>
   </data>
+  <data name="No company signing keys have been created yet." xml:space="preserve">
+    <value>Er zijn nog geen bedrijfsonderschrijvings sleutels aangemaakt.</value>
+  </data>
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+    <value>Open de detailspagina van de sleutel om te verifiëren dat uw wachtwoordzin de privésleutel ontgrendelt voordat u CI configureert.</value>
+  </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
     <value>OpenID Connect-integratie</value>
+  </data>
+  <data name="Personal API Keys" xml:space="preserve">
+    <value>Persoonlijke API-sleutels</value>
+  </data>
+  <data name="Personal API keys inherit your live role permissions on every signing request." xml:space="preserve">
+    <value>Persoonlijke API-sleutels erven uw actieve rolrechten bij elke ondertekeningsaanvraag.</value>
+  </data>
+  <data name="Public Verification Only" xml:space="preserve">
+    <value>Alleen openbare verificatie</value>
+  </data>
+  <data name="Public keys are downloadable by anyone for offline signature verification." xml:space="preserve">
+    <value>Openbare sleutels zijn door iedereen te downloaden voor offline verificatie van handtekeningen.</value>
+  </data>
+  <data name="Quick Setup for CI" xml:space="preserve">
+    <value>Snelinstelling voor CI</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>RBAC-autorisatie</value>
   </data>
   <data name="Read the document" xml:space="preserve">
     <value>Lees het document</value>
+  </data>
+  <data name="Read-Only Public Access" xml:space="preserve">
+    <value>Alleen-lezen openbare toegang</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Responsief Ontwerp</value>
@@ -143,6 +227,18 @@
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integreer naadloos met elke OpenID Connect-provider, met automatische rol-synchronisatie.</value>
+  </data>
+  <data name="Sign" xml:space="preserve">
+    <value>Handtekening</value>
+  </data>
+  <data name="Sign In" xml:space="preserve">
+    <value>Inloggen</value>
+  </data>
+  <data name="Sign in to create personal API keys for automated CI release signing." xml:space="preserve">
+    <value>Log in om persoonlijke API-sleutels te maken voor geautomatiseerd CI-release-onderhandelen.</value>
+  </data>
+  <data name="Sign in to view your permissions, test passphrases, or manage personal API keys." xml:space="preserve">
+    <value>Meld u aan om uw rechten te bekijken, wachtwoorden te testen of persoonlijke API-sleutels te beheren.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Slimme configuratie-overschrijvingen</value>
@@ -159,17 +255,29 @@
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Ondersteunt zowel omgevingsvariabelen als database-gebaseerde instellingen, met automatische prioriteit voor omgevingsvariabelen voor naadloze overschrijvingen.</value>
   </data>
+  <data name="Test Passphrase" xml:space="preserve">
+    <value>Passphrase testen</value>
+  </data>
+  <data name="Test the passphrase" xml:space="preserve">
+    <value>Test de wachtwoordzin</value>
+  </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>De navigatiebalk past zich automatisch aan op basis van gebruikersrollen en machtigingen.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Dit is een sjabloonproject, waar we de verkenner starten...</value>
   </data>
+  <data name="View All" xml:space="preserve">
+    <value>Alles weergeven</value>
+  </data>
   <data name="Welcome" xml:space="preserve">
     <value>Welkom</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Waarom de Aiursoft Template gebruiken?</value>
+  </data>
+  <data name="Your Signing Access" xml:space="preserve">
+    <value>Uw ondertekeningstoegang</value>
   </data>
 
 </root>
