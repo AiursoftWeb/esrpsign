@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -22,7 +21,7 @@
     <value>ป้ายชื่อที่มนุษย์อ่านได้ ซึ่งแสดงไว้เคียงข้างคีย์สาธารณะและลายนิ้วมือ OpenPGP</value>
   </data>
   <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
-    <value>หลังจากสร้างคีย์แล้ว คุณจะถูกลำดับไปยังหน้ารายละเอียด ซึ่งคุณสามารถคัดลอก Key ID และทดสอบรหัสผ่านของคุณได้ทันที</value>
+    <value>หลังจากสร้างคีย์แล้ว ระบบจะพาคุณไปยังหน้ารายละเอียด ซึ่งคุณสามารถคัดลอก Key ID และทดสอบรหัสผ่านของคุณได้ทันที</value>
   </data>
   <data name="Argon2 Key Passphrase" xml:space="preserve">
     <value>รหัสผ่านคีย์ Argon2</value>
@@ -64,7 +63,7 @@
     <value>ชื่อคีย์</value>
   </data>
   <data name="Re-enter the exact same passphrase" xml:space="preserve">
-    <value>กรอกพาสเฟรสมเดิมอีกครั้ง</value>
+    <value>ป้อนรหัสผ่านเดิมให้ตรงกันอีกครั้ง</value>
   </data>
   <data name="Server Data Protection" xml:space="preserve">
     <value>การปกป้องข้อมูลเซิร์ฟเวอร์</value>
@@ -72,7 +71,7 @@
   <data name="Show passphrase" xml:space="preserve">
     <value>แสดงรหัสผ่าน</value>
   </data>
-  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+  <data name="The encrypted envelope is wrapped again by this server's Data Protection key ring." xml:space="preserve">
     <value>ซองข้อมูลที่เข้ารหัสจะถูกห่อหุ้มอีกครั้งด้วยวงแหวนคีย์ Data Protection ของเซิร์ฟเวอร์นี้</value>
   </data>
   <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
@@ -88,7 +87,7 @@
     <value>รหัสผ่านของคุณจะสร้างกุญแจที่มีต้นทุนสูงเพื่อเข้ารหัสกุญแจส่วนตัว OpenPGP ก่อนการจัดเก็บ</value>
   </data>
   <data name="Zero Passphrase Retention" xml:space="preserve">
-    <value>การเก็บรักษาพาสเฟรสมูลค่าศูนย์</value>
+    <value>ไม่เก็บบันทึกรหัสผ่าน</value>
   </data>
   <data name="e.g. anduinos-release-2026" xml:space="preserve">
     <value>เช่น anduinos-release-2026</value>

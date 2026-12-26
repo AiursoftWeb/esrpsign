@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -34,16 +33,16 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Active" xml:space="preserve">
-    <value>Ενεργή</value>
+    <value>Ενεργό</value>
   </data>
   <data name="Active Keys" xml:space="preserve">
-    <value>Ενεργές Κλειδιά</value>
+    <value>Ενεργά Κλειδιά</value>
   </data>
   <data name="All" xml:space="preserve">
     <value>Όλα</value>
   </data>
-  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
-    <value>Μια κλειδί API κληρονομεί τα τρέχοντα δικαιώματα του λογαριασμού σας και την πρόσβαση υπογραφής. Στείλτε το χρησιμοποιώντας Authorization: Bearer. Μπορείτε να ρυθμίσετε τη διάρκεια ισχύος οποιουδήποτε κλειδιού (έως 100 χρόνια) χωρίς να αλλάξετε το μυστικό.</value>
+  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key's expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+    <value>Ένα κλειδί API κληρονομεί τα τρέχοντα δικαιώματα του λογαριασμού σας και την πρόσβαση υπογραφής. Στείλτε το χρησιμοποιώντας Authorization: Bearer. Μπορείτε να ρυθμίσετε τη διάρκεια ισχύος οποιουδήποτε κλειδιού (έως 100 χρόνια) χωρίς να αλλάξετε το μυστικό.</value>
   </data>
   <data name="Automate artifact signing with personal API keys" xml:space="preserve">
     <value>Αυτοματοποίηση της υπογραφής παραγώγων με προσωπικά κλειδιά API</value>
@@ -64,7 +63,7 @@
     <value>Δημιουργήστε το πρώτο σας κλειδί</value>
   </data>
   <data name="Create a personal API key to authenticate CI pipelines, SDK clients, or signing scripts using your current permissions." xml:space="preserve">
-    <value>Δημιουργήστε ένα προσωπικό κλειδί API για την ενοποίηση CI pipelines, πελατών SDK ή σενάρων υπογραφής χρησιμοποιώντας τα τρέχοντα δικαιώματά σας.</value>
+    <value>Δημιουργήστε ένα προσωπικό κλειδί API για τον έλεγχο ταυτότητας CI pipelines, πελατών SDK ή σεναρίων υπογραφής χρησιμοποιώντας τα τρέχοντα δικαιώματά σας.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Δημιουργήθηκε</value>
@@ -73,10 +72,10 @@
     <value>Επεξεργασία</value>
   </data>
   <data name="Expired" xml:space="preserve">
-    <value>Ληγμένες</value>
+    <value>Ληγμένο</value>
   </data>
   <data name="Expired Keys" xml:space="preserve">
-    <value>Ληγμένες Κλειδιά</value>
+    <value>Ληγμένα Κλειδιά</value>
   </data>
   <data name="Expiring Soon" xml:space="preserve">
     <value>Λήξη σύντομα</value>
@@ -109,7 +108,7 @@
     <value>Επόμενο</value>
   </data>
   <data name="No API keys match your current filter." xml:space="preserve">
-    <value>Κανένα κλειδί API δεν ταιριάζει με τον τρέχοντα φίλτρο σας.</value>
+    <value>Κανένα κλειδί API δεν ταιριάζει με το τρέχον φίλτρο σας.</value>
   </data>
   <data name="Previous" xml:space="preserve">
     <value>Προηγούμενο</value>
@@ -124,7 +123,7 @@
     <value>Αναζήτηση κλειδιών API</value>
   </data>
   <data name="Search name or prefix..." xml:space="preserve">
-    <value>Αναζήτηση ονόματος ή πρόθεσης...</value>
+    <value>Αναζήτηση ονόματος ή προθέματος...</value>
   </data>
   <data name="Showing {0}-{1} of {2}" xml:space="preserve">
     <value>Εμφάνιση {0}-{1} από {2}</value>

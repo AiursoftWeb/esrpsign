@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -58,7 +57,7 @@
     <value>Dán tổng kiểm tra, ghi chú phát hành hoặc văn bản danh mục...</value>
   </data>
   <data name="Selected Signing Key" xml:space="preserve">
-    <value>Chìa khóa ký đã chọn</value>
+    <value>Khóa ký đã chọn</value>
   </data>
   <data name="Show passphrase" xml:space="preserve">
     <value>Hiển thị mật khẩu</value>

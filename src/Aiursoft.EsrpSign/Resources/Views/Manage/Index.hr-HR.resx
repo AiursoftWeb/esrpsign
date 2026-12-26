@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -22,7 +21,7 @@
     <value>Upravljanje računom</value>
   </data>
   <data name="Change your account settings" xml:space="preserve">
-    <value>Promijenite postavke računa</value>
+    <value>Promijenite postavke svog računa</value>
   </data>
   <data name="Change your avatar" xml:space="preserve">
     <value>Promijenite svoj avatar</value>
@@ -40,16 +39,16 @@
     <value>Izbrišite svoj račun</value>
   </data>
   <data name="Delete your account data" xml:space="preserve">
-    <value>Obrišite podatke o računu</value>
+    <value>Izbrišite podatke svog računa</value>
   </data>
   <data name="Success!" xml:space="preserve">
-    <value>Uspjeh!</value>
+    <value>Uspješno!</value>
   </data>
-  <data name="You can&apos;t change your password because local authentication is disabled. Please edit your profile from the" xml:space="preserve">
-    <value>Ne možete promijeniti lozinku jer je lokalna autentikacija onemogućena. Molimo vas da uredite svoj profil od</value>
+  <data name="You can't change your password because local authentication is disabled. Please edit your profile from the" xml:space="preserve">
+    <value>Ne možete promijeniti lozinku jer je lokalna autentifikacija onemogućena. Molimo vas da uredite svoj profil putem</value>
   </data>
   <data name="auth provider" xml:space="preserve">
-    <value>autentifikacijski pružatelj</value>
+    <value>pružatelja autentifikacije</value>
   </data>
 
 </root>

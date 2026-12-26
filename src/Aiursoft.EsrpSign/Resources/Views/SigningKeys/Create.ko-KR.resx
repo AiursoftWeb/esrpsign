@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -40,7 +39,7 @@
     <value>취소</value>
   </data>
   <data name="Confirm Passphrase" xml:space="preserve">
-    <value>구분자 확인</value>
+    <value>패스프레이즈 확인</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>복사됨</value>
@@ -72,7 +71,7 @@
   <data name="Show passphrase" xml:space="preserve">
     <value>패스프레이즈 표시</value>
   </data>
-  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
+  <data name="The encrypted envelope is wrapped again by this server's Data Protection key ring." xml:space="preserve">
     <value>암호화된 봉투는 이 서버의 데이터 보호 키 링에 의해 다시 래핑됩니다.</value>
   </data>
   <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">

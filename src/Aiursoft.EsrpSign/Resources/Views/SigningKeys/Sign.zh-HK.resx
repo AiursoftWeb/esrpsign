@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -76,7 +75,7 @@
     <value>簽署文字（上限 64 KiB）</value>
   </data>
   <data name="Sign with" xml:space="preserve">
-    <value>使用</value>
+    <value>使用此金鑰簽署：</value>
   </data>
   <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
     <value>支援任何二進位或文字檔案，最大 64 MiB。直接串流至 OpenPGP 簽署器。</value>
@@ -88,7 +87,7 @@
     <value>要簽署的文本</value>
   </data>
   <data name="Up to 64 KiB of UTF-8 text. Line endings are normalized to LF before signing." xml:space="preserve">
-    <value>最多 64 KiB 嘅 UTF-8 文字。簽署前會將換行符統一為 LF。</value>
+    <value>最多 64 KiB 的 UTF-8 文字。簽署前會將換行符統一正規化為 LF。</value>
   </data>
   <data name="Verify Locally" xml:space="preserve">
     <value>本地驗證</value>

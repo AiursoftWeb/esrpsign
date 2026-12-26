@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -43,7 +42,7 @@
     <value>.gpg herunterladen</value>
   </data>
   <data name="Inspect key IDs and fingerprints, download OpenPGP public keys, verify passphrases, or sign release files." xml:space="preserve">
-    <value>Schlüsselerkennungsnummern und Fingerabdrücke anzeigen, OpenPGP-öffentliche Schlüssel herunterladen, Passphrasen überprüfen oder Release-Dateien signieren.</value>
+    <value>Schlüssel-IDs und Fingerabdrücke anzeigen, öffentliche OpenPGP-Schlüssel herunterladen, Passphrasen überprüfen oder Release-Dateien signieren.</value>
   </data>
   <data name="Key ID (UUID)" xml:space="preserve">
     <value>Schlüssel-ID (UUID)</value>
@@ -58,7 +57,7 @@
     <value>OpenPGP · Argon2id</value>
   </data>
   <data name="Sign" xml:space="preserve">
-    <value>Unterschrift</value>
+    <value>Signieren</value>
   </data>
   <data name="Test Passphrase" xml:space="preserve">
     <value>Passphrase testen</value>

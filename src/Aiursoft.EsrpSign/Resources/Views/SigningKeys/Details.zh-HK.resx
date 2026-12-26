@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -28,7 +27,7 @@
     <value>CI 環境變數</value>
   </data>
   <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
-    <value>請喺你嘅 CI runner 或者部署密鑰入面設定呢三個變數，以便用呢個金鑰簽名工件。</value>
+    <value>請在您的 CI Runner 或部署密鑰中設定這三個變數，以便使用此金鑰簽署構建產物。</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>已複製</value>
@@ -46,7 +45,7 @@
     <value>輸入密語以測試</value>
   </data>
   <data name="Generate a detached OpenPGP signature (.sig) directly in your browser." xml:space="preserve">
-    <value>直接喺瀏覽器生成分離式 OpenPGP 簽名（.sig）。</value>
+    <value>直接在瀏覽器中產生分離式 OpenPGP 簽名（.sig）。</value>
   </data>
   <data name="Hide passphrase" xml:space="preserve">
     <value>隱藏密碼</value>
@@ -121,13 +120,13 @@
     <value>Argon2id 金鑰已成功解鎖此私鑰。</value>
   </data>
   <data name="The Argon2id passphrase set when creating this key" xml:space="preserve">
-    <value>建立此金鑰時設定嘅 Argon2id 密碼</value>
+    <value>建立此金鑰時設定的 Argon2id 密碼</value>
   </data>
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
     <value>無法使用您輸入的通行密語解鎖私鑰。</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
-    <value>此伺服器嘅資料保護金鑰圈無法解包已儲存嘅私人金鑰封包。</value>
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>此伺服器的資料保護金鑰圈無法解開已儲存的私密金鑰封包。</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>數值</value>
@@ -138,8 +137,8 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>使用 GnuPG 驗證簽名</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
-    <value>請驗證您的密碼短语能否解鎖此金鑰的 Data Protection 及 Argon2id AES-256-GCM 封套。不會產生簽名，且密碼短语絕不會被儲存或記錄。</value>
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+    <value>請驗證您的密碼短語能否解鎖此金鑰的 Data Protection 及 Argon2id AES-256-GCM 封套。不會產生簽名，且密碼短語絕不會被儲存或記錄。</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
     <value>您的帳戶沒有權限使用公司私鑰進行簽署或驗證。</value>

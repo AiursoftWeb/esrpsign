@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,7 +18,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="API Keys" xml:space="preserve">
-    <value>Chìa khóa API</value>
+    <value>Khóa API</value>
   </data>
   <data name="API key revoked." xml:space="preserve">
     <value>Đã thu hồi khóa API.</value>
@@ -42,7 +41,7 @@
   <data name="All" xml:space="preserve">
     <value>Tất cả</value>
   </data>
-  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key&apos;s expiration time (up to 100 years) without changing the secret." xml:space="preserve">
+  <data name="An API key inherits your current account permissions and signing access. Send it using Authorization: Bearer. You can adjust any key's expiration time (up to 100 years) without changing the secret." xml:space="preserve">
     <value>Khóa API kế thừa các quyền và quyền ký hiện tại của tài khoản bạn. Hãy gửi nó bằng cách sử dụng Authorization: Bearer. Bạn có thể điều chỉnh thời gian hết hạn của bất kỳ khóa nào (tối đa 100 năm) mà không cần thay đổi bí mật.</value>
   </data>
   <data name="Automate artifact signing with personal API keys" xml:space="preserve">
@@ -94,7 +93,7 @@
     <value>Quản lý các token Bearer cá nhân cho việc ký tự động, các pipeline CI và SDK EsrpSign.</value>
   </data>
   <data name="Most Calls" xml:space="preserve">
-    <value>Nhiều cuộc gọi nhất</value>
+    <value>Nhiều lượt gọi nhất</value>
   </data>
   <data name="Name / Key" xml:space="preserve">
     <value>Tên / Khóa</value>
@@ -136,10 +135,10 @@
     <value>Trạng thái / Hết hạn</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
-    <value>Tổng số cuộc gọi</value>
+    <value>Tổng số lượt gọi</value>
   </data>
   <data name="Use" xml:space="preserve">
-    <value>Lượt sử dụng</value>
+    <value>Sử dụng</value>
   </data>
   <data name="Your API Keys" xml:space="preserve">
     <value>Khóa API của bạn</value>

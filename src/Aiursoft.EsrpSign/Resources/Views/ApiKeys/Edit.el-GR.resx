@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -49,7 +48,7 @@
     <value>Η λήξη ισχύος είναι υποχρεωτική και δεν μπορεί να υπερβαίνει τα 100 χρόνια από τώρα.</value>
   </data>
   <data name="Friendly Name" xml:space="preserve">
-    <value>Φιλικά όνομα</value>
+    <value>Φιλικό όνομα</value>
   </data>
   <data name="Key Details" xml:space="preserve">
     <value>Λεπτομέρειες Κλειδιού</value>
@@ -72,7 +71,7 @@
   <data name="Total Calls" xml:space="preserve">
     <value>Σύνολο Κλήσεων</value>
   </data>
-  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
+  <data name="Update the key's friendly name or expiration time without rotating the secret." xml:space="preserve">
     <value>Ενημερώστε το φιλικό όνομα ή τη λήξη του κλειδιού χωρίς να περιστρέφετε το μυστικό.</value>
   </data>
   <data name="e.g. Release CI Pipeline, Signing Runner" xml:space="preserve">

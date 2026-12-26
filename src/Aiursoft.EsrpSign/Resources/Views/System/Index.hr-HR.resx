@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,13 +18,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".NET Version" xml:space="preserve">
-    <value>Verzija .NET</value>
+    <value>.NET verzija</value>
   </data>
-  <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
-    <value>Pregled servera, procesa i konteksta trenutnog zahtjeva aplikacije.</value>
+  <data name="An overview of the application's server environment, process, and current request context." xml:space="preserve">
+    <value>Pregled poslužiteljskog okruženja aplikacije, procesa i konteksta trenutnog zahtjeva.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Primijenjeno / Definisano</value>
+    <value>Primijenjeno / Definirano</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Jeste li sigurni da želite ponovno pokrenuti aplikaciju? Ova radnja je nepovratna i prekinut će sve aktivne veze.</value>
@@ -40,7 +39,7 @@
     <value>Odustani</value>
   </data>
   <data name="Confirm Application Restart" xml:space="preserve">
-    <value>Potvrdite ponovni pokretanje aplikacije</value>
+    <value>Potvrdi ponovno pokretanje aplikacije</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Kreirano</value>
@@ -52,7 +51,7 @@
     <value>Migracije baze podataka</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Broj zapisa u tablicama baze podataka</value>
+    <value>Broj tablica baze podataka</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Direktorij</value>
@@ -61,7 +60,7 @@
     <value>Docker spremnik</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Environment</value>
+    <value>Okruženje</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>GC memorija</value>
@@ -70,7 +69,7 @@
     <value>Način GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Broj ručki</value>
+    <value>Broj handleova</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Zaglavlje</value>
@@ -85,7 +84,7 @@
     <value>Lokalni port</value>
   </data>
   <data name="Machine Name" xml:space="preserve">
-    <value>Ime stroja</value>
+    <value>Naziv stroja</value>
   </data>
   <data name="Memory Usage" xml:space="preserve">
     <value>Korištenje memorije</value>
@@ -100,7 +99,7 @@
     <value>Putanja</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Zaduženo: {0}</value>
+    <value>Na čekanju: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arhitektura procesa</value>
@@ -112,7 +111,7 @@
     <value>Protokol</value>
   </data>
   <data name="Reloading page..." xml:space="preserve">
-    <value>Ponovno učitavanje stranice...</value>
+    <value>Učitavanje stranice...</value>
   </data>
   <data name="Remote IP" xml:space="preserve">
     <value>Udaljena IP adresa</value>
@@ -121,7 +120,7 @@
     <value>Udaljeni port</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
-    <value>Zaglavlja HTTP zahtjeva</value>
+    <value>HTTP zaglavlja zahtjeva</value>
   </data>
   <data name="Request Properties" xml:space="preserve">
     <value>Svojstva zahtjeva</value>
@@ -136,7 +135,7 @@
     <value>Ponovno pokretanje...</value>
   </data>
   <data name="Rows" xml:space="preserve">
-    <value>Redaka</value>
+    <value>Retci</value>
   </data>
   <data name="Scheme" xml:space="preserve">
     <value>Shema</value>
@@ -148,7 +147,7 @@
     <value>Vrijeme poslužitelja</value>
   </data>
   <data name="Start Time" xml:space="preserve">
-    <value>Vrijeme pokretanja</value>
+    <value>Vrijeme početka</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>Sustav</value>
@@ -160,10 +159,10 @@
     <value>Tablica</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>Ovo će uredno zatvoriti aplikaciju. Procesni upravitelj će je ponovno pokrenuti.</value>
+    <value>Ovo će uredno zatvoriti aplikaciju. Procesni menadžer trebao bi je ponovno pokrenuti.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Broj nitki</value>
+    <value>Broj niti</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Vrijeme rada</value>

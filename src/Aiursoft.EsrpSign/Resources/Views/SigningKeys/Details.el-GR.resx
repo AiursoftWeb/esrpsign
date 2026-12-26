@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -22,13 +21,13 @@
     <value>Φράση κλειδιού Argon2</value>
   </data>
   <data name="Back to Signing Keys" xml:space="preserve">
-    <value>Επιστροφή στις Κλειδιά Υπογραφής</value>
+    <value>Επιστροφή στα Κλειδιά Υπογραφής</value>
   </data>
   <data name="CI Environment Variables" xml:space="preserve">
     <value>Μεταβλητές Περιβάλλοντος CI</value>
   </data>
   <data name="Configure these three variables in your CI runner or deployment secrets to sign artifacts with this key." xml:space="preserve">
-    <value>Ρυθμίστε αυτές τις τρεις μεταβλητές στον εκτελεστή CI ή στα μυστικά ανάπτυξης για να υπογράψετε τα παραγώματα με αυτόν τον κλειδί.</value>
+    <value>Ρυθμίστε αυτές τις τρεις μεταβλητές στον εκτελεστή CI ή στα μυστικά ανάπτυξης για να υπογράψετε τα αρχεία με αυτό το κλειδί.</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Αντιγράφηκε</value>
@@ -61,7 +60,7 @@
     <value>Ταυτότητα Κλειδιού &amp; Δημόσια Επαλήθευση</value>
   </data>
   <data name="Key ring mismatch." xml:space="preserve">
-    <value>Μητάντσια δακτυλιδιού κλειδιών.</value>
+    <value>Αναντιστοιχία δακτυλίου κλειδιών.</value>
   </data>
   <data name="Manage API Keys" xml:space="preserve">
     <value>Διαχείριση κλειδιών API</value>
@@ -106,7 +105,7 @@
     <value>Συνδεθείτε με έναν εξουσιοδοτημένο λογαριασμό για να δοκιμάσετε φράσεις κλειδιού ή να υπογράψετε εκδόσεις.</value>
   </data>
   <data name="Sign with This Key" xml:space="preserve">
-    <value>Υπογραφή με αυτόν τον κλειδί</value>
+    <value>Υπογραφή με αυτό το κλειδί</value>
   </data>
   <data name="Signing key created." xml:space="preserve">
     <value>Δημιουργήθηκε κλειδί υπογραφής.</value>
@@ -124,10 +123,10 @@
     <value>Ο κωδικός πρόσβασης Argon2id που ορίστηκε κατά τη δημιουργία αυτού του κλειδιού</value>
   </data>
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
-    <value>Το ιδιωτικό κλειδί δεν μπόρεσε να αποκλειδωθεί με τη φράση κωδικού που εισήγαγετε.</value>
+    <value>Το ιδιωτικό κλειδί δεν μπόρεσε να ξεκλειδωθεί με τη φράση-κλειδί που εισαγάγατε.</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
-    <value>Το δακτύλιο κλειδιών Προστασίας Δεδομένων αυτού του διακομιστή δεν μπόρεσε να ξετυλίξει το αποθηκευμένο φάκελο ιδιωτικού κλειδιού.</value>
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>Ο δακτύλιος κλειδιών Προστασίας Δεδομένων αυτού του διακομιστή δεν μπόρεσε να αποσυσκευάσει το αποθηκευμένο περίβλημα ιδιωτικού κλειδιού.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Τιμή</value>
@@ -138,7 +137,7 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>Επαλήθευση υπογραφής με GnuPG</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
     <value>Βεβαιωθείτε ότι η φράση-κλειδί σας αποκλειδώνει το περίβλημα Data Protection και Argon2id AES-256-GCM αυτού του κλειδιού. Δεν δημιουργείται υπογραφή και η φράση-κλειδί δεν αποθηκεύεται ή καταγράφεται ποτέ.</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">

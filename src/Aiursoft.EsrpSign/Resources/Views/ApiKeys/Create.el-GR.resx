@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -55,7 +54,7 @@
     <value>Δημιουργία Κλειδιού</value>
   </data>
   <data name="Generate a personal Bearer token for CI pipelines, SDK clients, and automated signing using your account permissions." xml:space="preserve">
-    <value>Δημιουργήστε ένα προσωπικό Bearer token για CI pipelines, SDK clients και αυτόματο υπογραφή χρησιμοποιώντας τα δικαιώματα του λογαριασμού σας.</value>
+    <value>Δημιουργήστε ένα προσωπικό Bearer token για CI pipelines, SDK clients και αυτόματη υπογραφή χρησιμοποιώντας τα δικαιώματα του λογαριασμού σας.</value>
   </data>
   <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
     <value>Τα κλειδιά λήγουν αυτόματα (μέγιστο 100 έτη). Μπορείτε να ρυθμίσετε την ώρα λήξης αργότερα χωρίς να περιστρέψετε το κλειδί.</value>
