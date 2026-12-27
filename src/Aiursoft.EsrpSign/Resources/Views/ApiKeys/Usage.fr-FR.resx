@@ -1,10 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <xs:schema id="root">
-        <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-    </xs:schema>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -56,20 +57,20 @@
   <data name="Never" xml:space="preserve">
     <value>Jamais</value>
   </data>
-  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
     <value>Veuillez copier votre nouvelle clé API maintenant. Vous ne pourrez plus la voir !</value>
   </data>
   <data name="Register Aiursoft.EsrpSign.SDK and call SignFileAsync with your personal API key." xml:space="preserve">
     <value>Enregistrez Aiursoft.EsrpSign.SDK et appelez SignFileAsync avec votre clé API personnelle.</value>
   </data>
   <data name="Send the personal API key in the Authorization: Bearer header to sign payloads or files." xml:space="preserve">
-    <value>Envoyez la clé API personnelle dans l'en-tête Authorization: Bearer pour signer les charges utiles ou les fichiers.</value>
+    <value>Envoyez la clé API personnelle dans l&apos;en-tête Authorization: Bearer pour signer les charges utiles ou les fichiers.</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
     <value>Affiché une seule fois</value>
   </data>
   <data name="Sign Data via HTTP API with curl" xml:space="preserve">
-    <value>Signer des données via l'API HTTP avec curl</value>
+    <value>Signer des données via l&apos;API HTTP avec curl</value>
   </data>
   <data name="Store these variables as masked CI secrets instead of committing credentials to source control." xml:space="preserve">
     <value>Stockez ces variables en tant que secrets CI masqués plutôt que de valider les identifiants dans le contrôle de versions.</value>
@@ -81,7 +82,7 @@
     <value>Total des appels</value>
   </data>
   <data name="Use in CI / Environment Variables (Recommended)" xml:space="preserve">
-    <value>Utilisation dans CI / Variables d'environnement (Recommandé)</value>
+    <value>Utilisation dans CI / Variables d&apos;environnement (Recommandé)</value>
   </data>
   <data name="Use this key to authenticate CI pipelines, the EsrpSign SDK, or HTTP signing requests with your current account permissions." xml:space="preserve">
     <value>Utilisez cette clé pour authentifier les pipelines CI, le SDK EsrpSign ou les requêtes de signature HTTP avec les autorisations actuelles de votre compte.</value>
