@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -97,7 +96,7 @@
     <value>تسجيل الدخول</value>
   </data>
   <data name="Sign Text (up to 64 KiB)" xml:space="preserve">
-    <value>توقيع نص (حتى 64 كيبايت)</value>
+    <value>توقيع نص (حتى 64 كيلوبايت)</value>
   </data>
   <data name="Sign Text or File" xml:space="preserve">
     <value>توقيع نص أو ملف</value>
@@ -106,7 +105,7 @@
     <value>سجّل الدخول بحساب مصرّح به لاختبار العبارات السرية أو توقيع الإصدارات.</value>
   </data>
   <data name="Sign with This Key" xml:space="preserve">
-    <value>التوقيع بهذه المفتاح</value>
+    <value>التوقيع بهذا المفتاح</value>
   </data>
   <data name="Signing key created." xml:space="preserve">
     <value>تم إنشاء مفتاح التوقيع.</value>
@@ -126,7 +125,7 @@
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
     <value>تعذر فتح قفل المفتاح الخاص باستخدام العبارة السرية التي أدخلتها.</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
     <value>تعذر على سلسلة مفاتيح حماية البيانات في هذا الخادم فك غلاف المفتاح الخاص المخزّن.</value>
   </data>
   <data name="Value" xml:space="preserve">
@@ -138,11 +137,11 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>التحقق من توقيع باستخدام GnuPG</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
     <value>تحقق من أن العبارة السرية الخاصة بك تفتح غلاف حماية البيانات وArgon2id AES-256-GCM لهذا المفتاح. لا يتم توليد توقيع، ولا يتم تخزين العبارة السرية أو تسجيلها أبدًا.</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
-    <value>لا تملك حسابك إذنًا للتوقيع باستخدام مفاتيح الشركة الخاصة أو التحقق منها.</value>
+    <value>لا يملك حسابك إذنًا للتوقيع باستخدام مفاتيح الشركة الخاصة أو التحقق منها.</value>
   </data>
 
 </root>

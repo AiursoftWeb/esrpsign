@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -25,7 +24,7 @@
     <value>Κωδικός πρόσβασης κλειδιού Argon2</value>
   </data>
   <data name="Back to Key Details" xml:space="preserve">
-    <value>Επιστροφή στα Λεπτομέρειες Κλειδιού</value>
+    <value>Επιστροφή στις Λεπτομέρειες Κλειδιού</value>
   </data>
   <data name="Copied" xml:space="preserve">
     <value>Αντιγράφηκε</value>
@@ -58,7 +57,7 @@
     <value>Επικολλήστε αθροίσματα ελέγχου, σημειώσεις έκδοσης ή κείμενο κατάλογου...</value>
   </data>
   <data name="Selected Signing Key" xml:space="preserve">
-    <value>Επιλεγμένο Κλειστό Υπογραφής</value>
+    <value>Επιλεγμένο Κλειδί Υπογραφής</value>
   </data>
   <data name="Show passphrase" xml:space="preserve">
     <value>Εμφάνιση φράσης κωδικού</value>
@@ -79,7 +78,7 @@
     <value>Υπογραφή με</value>
   </data>
   <data name="Supports any binary or text file up to 64 MiB. Streamed directly to the OpenPGP signer." xml:space="preserve">
-    <value>Υποστηρίζει οποιοδήποτε αρχείο binary ή κειμένου έως 64 MiB. Ροοποιείται απευθείας στον υπογράφη OpenPGP.</value>
+    <value>Υποστηρίζει οποιοδήποτε δυαδικό αρχείο ή αρχείο κειμένου έως 64 MiB. Μεταδίδεται σε ροή απευθείας στον υπογραφέα OpenPGP.</value>
   </data>
   <data name="Test Passphrase" xml:space="preserve">
     <value>Δοκιμή συνθηματικού</value>

@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -72,8 +71,8 @@
   <data name="Total Calls" xml:space="preserve">
     <value>총 호출 수</value>
   </data>
-  <data name="Update the key&apos;s friendly name or expiration time without rotating the secret." xml:space="preserve">
-    <value>시크릿을 회전하지 않고 키의 사용자 지정 이름이나 만료 시간을 업데이트합니다.</value>
+  <data name="Update the key's friendly name or expiration time without rotating the secret." xml:space="preserve">
+    <value>시크릿을 교체하지 않고 키의 표시 이름이나 만료 시간을 업데이트합니다.</value>
   </data>
   <data name="e.g. Release CI Pipeline, Signing Runner" xml:space="preserve">
     <value>예: 릴리스 CI 파이프라인, 서명 러너</value>

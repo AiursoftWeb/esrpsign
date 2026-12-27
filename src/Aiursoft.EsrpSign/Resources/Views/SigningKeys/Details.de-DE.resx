@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -126,7 +125,7 @@
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
     <value>Der private Schlüssel konnte nicht mit der von Ihnen eingegebenen Passphrase entschlüsselt werden.</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
     <value>Der Daten-Schutzschlüsselring dieses Servers konnte die gespeicherte private Schlüsselhülle nicht entschlüsseln.</value>
   </data>
   <data name="Value" xml:space="preserve">
@@ -138,11 +137,11 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>Signatur mit GnuPG überprüfen</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
     <value>Stellen Sie sicher, dass Ihr Kennwort die Daten-Schutz- und Argon2id AES-256-GCM-Hülle dieses Schlüssels entschlüsselt. Es wird keine Signatur erstellt und das Kennwort wird niemals gespeichert oder protokolliert.</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">
-    <value>Ihr Konto hat keine Berechtigung, mit Firmenschlüsselprivatschlüsseln zu signieren oder diese zu verifizieren.</value>
+    <value>Ihr Konto hat keine Berechtigung, mit privaten Firmenschlüsseln zu signieren oder diese zu überprüfen.</value>
   </data>
 
 </root>

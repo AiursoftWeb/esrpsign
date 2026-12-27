@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -85,7 +84,7 @@
     <value>URL для загрузки открытого ключа</value>
   </data>
   <data name="Save the Key ID below and run a quick passphrase test on the right to confirm your password manager entry." xml:space="preserve">
-    <value>Сохраните идентификатор ключа ниже и выполните быструю проверку пароля-фразы справа, чтобы подтвердить запись в вашем менеджере паролей.</value>
+    <value>Сохраните идентификатор ключа ниже и выполните быструю проверку парольной фразы справа, чтобы подтвердить запись в вашем менеджере паролей.</value>
   </data>
   <data name="Show passphrase" xml:space="preserve">
     <value>Показать парольную фразу</value>
@@ -126,7 +125,7 @@
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
     <value>Частный ключ не удалось разблокировать с помощью введённой вами парольной фразы.</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
     <value>Кольцо ключей защиты данных этого сервера не смогло распаковать сохранённую оболочку закрытого ключа.</value>
   </data>
   <data name="Value" xml:space="preserve">
@@ -138,7 +137,7 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>Проверка подписи с помощью GnuPG</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
     <value>Проверьте, что ваша фраза-пароль открывает контейнер Data Protection с Argon2id и AES-256-GCM для этого ключа. Подпись не генерируется, а фраза-пароль никогда не сохраняется и не записывается в журнал.</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">

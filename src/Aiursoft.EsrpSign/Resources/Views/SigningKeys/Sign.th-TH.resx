@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -52,7 +51,7 @@
     <value>ID ของคีย์</value>
   </data>
   <data name="OpenPGP Fingerprint" xml:space="preserve">
-    <value>ลายเซ็นดิจิทัล OpenPGP</value>
+    <value>ลายนิ้วมือ OpenPGP</value>
   </data>
   <data name="Paste checksums, release notes, or manifest text..." xml:space="preserve">
     <value>วางค่า checksum หมายเหตุการเผยแพร่ หรือข้อความ manifest...</value>
@@ -91,7 +90,7 @@
     <value>ข้อความ UTF-8 สูงสุด 64 KiB การสิ้นสุดบรรทัดจะถูกปรับให้เป็น LF ก่อนลงนาม</value>
   </data>
   <data name="Verify Locally" xml:space="preserve">
-    <value>ตรวจสอบในระดับท้องถิ่น</value>
+    <value>ตรวจสอบในเครื่อง</value>
   </data>
 
 </root>

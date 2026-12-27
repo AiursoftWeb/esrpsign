@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,7 +18,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
-    <value>Nhãn có thể đọc được bằng người dùng, hiển thị cùng với khóa công khai và dấu vân tay OpenPGP.</value>
+    <value>Nhãn dễ đọc hiển thị cùng với khóa công khai và dấu vân tay OpenPGP.</value>
   </data>
   <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
     <value>Sau khi tạo khóa, bạn sẽ được chuyển đến trang Chi tiết của khóa, nơi bạn có thể sao chép ID khóa và ngay lập tức kiểm tra cụm mật khẩu của mình.</value>
@@ -34,7 +33,7 @@
     <value>Tối thiểu 12 ký tự</value>
   </data>
   <data name="Back to Signing Keys" xml:space="preserve">
-    <value>Quay lại Chìa khóa Ký</value>
+    <value>Quay lại Khóa Ký</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -72,8 +71,8 @@
   <data name="Show passphrase" xml:space="preserve">
     <value>Hiển thị mật khẩu</value>
   </data>
-  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
-    <value>Bao bì đã mã hóa được bọc lại một lần nữa bằng vòng khóa Data Protection của máy chủ này.</value>
+  <data name="The encrypted envelope is wrapped again by this server's Data Protection key ring." xml:space="preserve">
+    <value>Lớp mã hóa được bọc thêm một lần nữa bằng vòng khóa Data Protection của máy chủ này.</value>
   </data>
   <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
     <value>Mật khẩu không bao giờ được lưu trữ hoặc ghi lại. Chất liệu khóa dạng văn bản thuần túy sẽ được xóa khỏi bộ nhớ ngay sau mỗi thao tác.</value>
@@ -88,7 +87,7 @@
     <value>Mật khẩu của bạn tạo ra một khóa có chi phí cao, mã hóa khóa riêng OpenPGP trước khi lưu trữ.</value>
   </data>
   <data name="Zero Passphrase Retention" xml:space="preserve">
-    <value>Giữ mật khẩu bằng không</value>
+    <value>Không lưu giữ mật khẩu</value>
   </data>
   <data name="e.g. anduinos-release-2026" xml:space="preserve">
     <value>vd. anduinos-release-2026</value>

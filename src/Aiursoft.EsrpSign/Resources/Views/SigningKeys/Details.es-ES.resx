@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -126,8 +125,8 @@
   <data name="The private key could not be unlocked with the passphrase you entered." xml:space="preserve">
     <value>No se pudo desbloquear la clave privada con la frase de contraseña introducida.</value>
   </data>
-  <data name="This server&apos;s Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
-    <value>El anillo de claves de Protección de datos de este servidor no pudo desenrollar el sobre de la clave privada almacenada.</value>
+  <data name="This server's Data Protection key ring could not unwrap the stored private key envelope." xml:space="preserve">
+    <value>El anillo de claves de Protección de datos de este servidor no pudo descifrar el sobre de la clave privada almacenada.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>Valor</value>
@@ -138,7 +137,7 @@
   <data name="Verify a Signature with GnuPG" xml:space="preserve">
     <value>Verificar una firma con GnuPG</value>
   </data>
-  <data name="Verify that your passphrase unlocks this key&apos;s Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
+  <data name="Verify that your passphrase unlocks this key's Data Protection and Argon2id AES-256-GCM envelope. No signature is generated and the passphrase is never stored or logged." xml:space="preserve">
     <value>Verifique que su frase de contraseña desbloquee el sobre de Data Protection y Argon2id AES-256-GCM de esta clave. No se genera ninguna firma y la frase de contraseña nunca se almacena ni se registra.</value>
   </data>
   <data name="Your account does not have permission to sign with or verify company private keys." xml:space="preserve">

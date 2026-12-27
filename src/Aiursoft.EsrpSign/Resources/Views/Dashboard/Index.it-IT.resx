@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,16 +18,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Supporto &quot;fire-and-forget&quot; per attività a lungo termine (come email o IA), con interfaccia grafica per la gestione della coda, elaborazione parallela e annullamento.</value>
+    <value>Supporto "fire-and-forget" per attività a lungo termine (come email o IA), con interfaccia grafica per la gestione della coda, elaborazione parallela e annullamento.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Un sistema RBAC (Role-Based Access Control) integrato per la gestione granulare delle autorizzazioni.</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>Una soluzione completa per l&apos;autenticazione utente e la gestione del profilo, immediatamente utilizzabile.</value>
+    <value>Una soluzione completa per l'autenticazione utente e la gestione del profilo, immediatamente utilizzabile.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Una soluzione completa per l&apos;autenticazione utente e la gestione del profilo.</value>
+    <value>Una soluzione completa per l'autenticazione utente e la gestione del profilo.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Un layout completamente reattivo che appare eccellente sia su dispositivi desktop che mobili.</value>
@@ -37,7 +36,7 @@
     <value>Una base moderna, ricca di funzionalità e altamente estensibile per la tua prossima applicazione web.</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
-    <value>Traduzioni Basate sull&apos;Intelligenza Artificiale</value>
+    <value>Traduzioni Basate sull'Intelligenza Artificiale</value>
   </data>
   <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
     <value>Token Bearer attivi associati al tuo account per pipeline CI e client SDK.</value>
@@ -46,7 +45,7 @@
     <value>Tutte le chiavi di firma</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Tutte le dipendenze vengono registrate automaticamente e sono sempre disponibili tramite l&apos;iniezione tramite costruttore.</value>
+    <value>Tutte le dipendenze vengono registrate automaticamente e sono sempre disponibili tramite l'iniezione tramite costruttore.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Modalità Scura Automatica</value>
@@ -55,13 +54,13 @@
     <value>Iniezione Automatica delle Dipendenze</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Gestione automatica dell&apos;ora locale</value>
+    <value>Gestione automatica dell'ora locale</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
     <value>Traduzione automatica basata su intelligenza artificiale in 28 lingue per una portata globale.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Traduzione automatica, guidata dall&apos;IA, in 28 lingue.</value>
+    <value>Traduzione automatica, guidata dall'IA, in 28 lingue.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Elaborazione dei processi in background</value>
@@ -120,8 +119,8 @@
   <data name="Details" xml:space="preserve">
     <value>Dettagli</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Sviluppa esclusivamente in UTC mentre il sistema converte e visualizza automaticamente le date nell&apos;ora locale dell&apos;utente.</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>Sviluppa esclusivamente in UTC mentre il sistema converte e visualizza automaticamente le date nell'ora locale dell'utente.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Containerizzato per il Deployment</value>
@@ -133,13 +132,13 @@
     <value>Barra di navigazione dinamica</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Passa facilmente da un provider di database all&apos;altro, inclusi SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
+    <value>Passa facilmente da un provider di database all'altro, inclusi SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Passa facilmente tra provider come SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Scriverli in modo semplice gli test di integrazione utilizzando database in memoria, sistemi di file temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
+    <value>Scrivi facilmente test di integrazione utilizzando database in memoria, file system temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
     <value>Offre un sistema di gestione file integrato con compressione automatica degli avatar e protezione della privacy.</value>
@@ -151,7 +150,7 @@
     <value>Impronta digitale:</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Gestisci i compiti ricorrenti come pulizia e sincronizzazione con un&apos;interfaccia grafica completa per il monitoraggio della cronologia di esecuzione e dei log.</value>
+    <value>Gestisci i compiti ricorrenti come pulizia e sincronizzazione con un'interfaccia grafica completa per il monitoraggio della cronologia di esecuzione e dei log.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Ciao Mondo!</value>
@@ -186,7 +185,7 @@
   <data name="No company signing keys have been created yet." xml:space="preserve">
     <value>Non sono ancora stati creati chiavi di firma aziendali.</value>
   </data>
-  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+  <data name="Open the key's details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
     <value>Apri la pagina dei dettagli della chiave per verificare che la passphrase sblocchi la chiave privata prima di configurare la CI.</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
@@ -243,17 +242,17 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Sovrascrizioni Intelligenti alla Configurazione</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Modalità scura intelligente che si adatta alle impostazioni di sistema dell&apos;utente.</value>
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+    <value>Modalità scura intelligente che si adatta alle impostazioni di sistema dell'utente.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Modalità scura intelligente che si adatta automaticamente alle impostazioni di sistema dell&apos;utente.</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>Modalità scura intelligente che si adatta automaticamente alle impostazioni di sistema dell'utente.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Avvia un nuovo progetto</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Supporta sia le variabili d&apos;ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d&apos;ambiente per sovrascritture senza interruzioni.</value>
+    <value>Supporta sia le variabili d'ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d'ambiente per sovrascritture senza interruzioni.</value>
   </data>
   <data name="Test Passphrase" xml:space="preserve">
     <value>Testa passphrase</value>
@@ -262,7 +261,7 @@
     <value>Testa la passphrase</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>La barra di navigazione si adatta automaticamente in base ai ruoli e alle autorizzazioni dell&apos;utente.</value>
+    <value>La barra di navigazione si adatta automaticamente in base ai ruoli e alle autorizzazioni dell'utente.</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
     <value>Questo è un progetto template, da cui iniziamo il viaggio...</value>

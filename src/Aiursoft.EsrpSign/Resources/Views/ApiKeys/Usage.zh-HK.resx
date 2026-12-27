@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -57,14 +56,14 @@
   <data name="Never" xml:space="preserve">
     <value>從未</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
     <value>請立即複製你的新 API 金鑰。之後將無法再次查看！</value>
   </data>
   <data name="Register Aiursoft.EsrpSign.SDK and call SignFileAsync with your personal API key." xml:space="preserve">
     <value>註冊 Aiursoft.EsrpSign.SDK 並使用個人 API 金鑰呼叫 SignFileAsync。</value>
   </data>
   <data name="Send the personal API key in the Authorization: Bearer header to sign payloads or files." xml:space="preserve">
-    <value>喺 Authorization: Bearer 標頭中發送個人 API 金鑰，以對 payload 或檔案進行簽名。</value>
+    <value>在 Authorization: Bearer 標頭中傳送個人 API 金鑰，以對負載或檔案進行簽署。</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
     <value>僅顯示一次</value>
@@ -91,7 +90,7 @@
     <value>使用 .NET SDK</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>你嘅新 API 金鑰</value>
+    <value>您的新 API 金鑰</value>
   </data>
 
 </root>

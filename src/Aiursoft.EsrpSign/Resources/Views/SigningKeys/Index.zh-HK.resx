@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -31,7 +30,7 @@
     <value>建立簽署金鑰</value>
   </data>
   <data name="Create your first company OpenPGP key to start signing releases and publishing verifiable public keys." xml:space="preserve">
-    <value>建立你嘅第一把公司 OpenPGP 金鑰，開始簽署發布並發佈可驗證嘅公開金鑰。</value>
+    <value>建立您的第一把公司 OpenPGP 金鑰，開始簽署發布版本並發佈可驗證的公開金鑰。</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>建立於</value>

@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -40,7 +39,7 @@
     <value>Tłumaczenia wspomagane przez sztuczną inteligencję</value>
   </data>
   <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
-    <value>Aktywne tokeny Bearer przypisane do Twojego konta dla pipeline&apos;ów CI i klientów SDK.</value>
+    <value>Aktywne tokeny Bearer przypisane do Twojego konta dla pipeline'ów CI i klientów SDK.</value>
   </data>
   <data name="All Signing Keys" xml:space="preserve">
     <value>Wszystkie klucze podpisywania</value>
@@ -61,7 +60,7 @@
     <value>Automatyczne, napędzane sztuczną inteligencją tłumaczenie na 28 języków dla globalnego zasięgu.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatyczna, oparta na AI tłumaczenie na 28 języków.</value>
+    <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Przetwarzanie zadań w tle</value>
@@ -120,14 +119,14 @@
   <data name="Details" xml:space="preserve">
     <value>Szczegóły</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłączni w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>Twórz wyłącznie w strefie czasowej UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Przygotowane do wdrożenia z Dockerem</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Zaopatrzony w Docker do łatwego wdrożenia</value>
+    <value>Skonteneryzowany z Dockerem dla łatwego wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamiczny pasek nawigacji</value>
@@ -186,7 +185,7 @@
   <data name="No company signing keys have been created yet." xml:space="preserve">
     <value>Nie utworzono jeszcze żadnych kluczy podpisowych firmy.</value>
   </data>
-  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+  <data name="Open the key's details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
     <value>Otwórz stronę szczegółów klucza, aby upewnić się, że twoje hasło odblokowuje klucz prywatny, przed skonfigurowaniem CI.</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
@@ -243,10 +242,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Inteligentne Zastępowanie Konfiguracji</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Inteligentny tryb ciemny, który dostosowuje się do ustawień systemu użytkownika.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Inteligentny tryb ciemny, który automatycznie dostosowuje się do ustawień systemowych użytkownika.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">

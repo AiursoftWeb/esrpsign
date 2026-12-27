@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -19,7 +18,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A human-readable label displayed alongside the public key and OpenPGP fingerprint." xml:space="preserve">
-    <value>Ένα αναγνώσιμο από ανθρώπους ετικέτα που εμφανίζεται μαζί με το δημόσιο κλειδί και το αποτύπωμα OpenPGP.</value>
+    <value>Μια αναγνώσιμη από ανθρώπους ετικέτα που εμφανίζεται μαζί με το δημόσιο κλειδί και το αποτύπωμα OpenPGP.</value>
   </data>
   <data name="After creating the key, you will be taken to its Details page where you can copy the Key ID and immediately test your passphrase." xml:space="preserve">
     <value>Μετά τη δημιουργία του κλειδιού, θα μεταφερθείτε στη σελίδα Λεπτομερειών του, όπου μπορείτε να αντιγράψετε το Key ID και να δοκιμάσετε αμέσως τη φράση-κλειδί σας.</value>
@@ -72,8 +71,8 @@
   <data name="Show passphrase" xml:space="preserve">
     <value>Εμφάνιση φράσης κωδικού</value>
   </data>
-  <data name="The encrypted envelope is wrapped again by this server&apos;s Data Protection key ring." xml:space="preserve">
-    <value>Το κρυπτογραφημένο περιβόλι τυλίγεται ξανά από τον δακτύλιο κλειδιών Προστασίας Δεδομένων του συγκεκριμένου διακομιστή.</value>
+  <data name="The encrypted envelope is wrapped again by this server's Data Protection key ring." xml:space="preserve">
+    <value>Το κρυπτογραφημένο περίβλημα τυλίγεται ξανά από τον δακτύλιο κλειδιών Προστασίας Δεδομένων αυτού του διακομιστή.</value>
   </data>
   <data name="The passphrase is never saved or logged. Plaintext key material is wiped from memory right after each operation." xml:space="preserve">
     <value>Η κωδική φράση δεν αποθηκεύεται ποτέ ούτε καταγράφεται στα αρχεία. Το υλικό κλειδιού σε καθαρό κείμενο σβήνει από τη μνήμη αμέσως μετά από κάθε λειτουργία.</value>
@@ -85,10 +84,10 @@
     <value>Χρησιμοποιήστε 12 έως 256 bytes UTF-8. Αποθηκεύστε το στον διαχειριστή κωδικών πρόσβασης της εταιρείας σας — δεν μπορεί να ανακτηθεί εάν χαθεί.</value>
   </data>
   <data name="Your passphrase derives a high-cost key that encrypts the OpenPGP private key before storage." xml:space="preserve">
-    <value>Η φράση-κλειδί σας παράγει έναν κλειδί υψηλού κόστους που κρυπτογραφεί το ιδιωτικό κλειδί OpenPGP πριν αποθηκευτεί.</value>
+    <value>Η φράση-κλειδί σας παράγει ένα κλειδί υψηλού υπολογιστικού κόστους που κρυπτογραφεί το ιδιωτικό κλειδί OpenPGP πριν αποθηκευτεί.</value>
   </data>
   <data name="Zero Passphrase Retention" xml:space="preserve">
-    <value>Μηδενική Διατήρηση Φράσης Κρίματος</value>
+    <value>Μηδενική Διατήρηση Φράσης Κλειδιού</value>
   </data>
   <data name="e.g. anduinos-release-2026" xml:space="preserve">
     <value>π.χ. anduinos-release-2026</value>

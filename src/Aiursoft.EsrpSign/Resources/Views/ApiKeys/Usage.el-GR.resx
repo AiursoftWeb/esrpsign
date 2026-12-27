@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -25,7 +24,7 @@
     <value>Ενεργό</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
-    <value>Επιστροφή στις Κλειδιά API</value>
+    <value>Επιστροφή στα Κλειδιά API</value>
   </data>
   <data name="Copied." xml:space="preserve">
     <value>Αντιγράφηκε.</value>
@@ -34,7 +33,7 @@
     <value>Αντιγραφή</value>
   </data>
   <data name="Copy failed. Copy the selected command manually." xml:space="preserve">
-    <value>Η αντιγραφή απέτυχε. Αντιγράψτε τη所选μένη εντολή χειροκίνητα.</value>
+    <value>Η αντιγραφή απέτυχε. Αντιγράψτε την επιλεγμένη εντολή χειροκίνητα.</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Επεξεργασία</value>
@@ -57,14 +56,14 @@
   <data name="Never" xml:space="preserve">
     <value>Ποτέ</value>
   </data>
-  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
-    <value>Παρακαλούμε αντιγράψτε τον νέο σας κλειδί API τώρα. Δεν θα μπορείτε να το δείτε ξανά!</value>
+  <data name="Please copy your new API key now. You won't be able to see it again!" xml:space="preserve">
+    <value>Παρακαλούμε αντιγράψτε το νέο σας κλειδί API τώρα. Δεν θα μπορείτε να το δείτε ξανά!</value>
   </data>
   <data name="Register Aiursoft.EsrpSign.SDK and call SignFileAsync with your personal API key." xml:space="preserve">
     <value>Καταχωρίστε το Aiursoft.EsrpSign.SDK και καλέστε τη μέθοδο SignFileAsync χρησιμοποιώντας το προσωπικό σας κλειδί API.</value>
   </data>
   <data name="Send the personal API key in the Authorization: Bearer header to sign payloads or files." xml:space="preserve">
-    <value>Στείλτε το προσωπικό API key στο κεφάλαιο Authorization: Bearer για την υπογραφή φορτίων ή αρχείων.</value>
+    <value>Στείλτε το προσωπικό κλειδί API στην κεφαλίδα Authorization: Bearer για την υπογραφή δεδομένων ή αρχείων.</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
     <value>Εμφανίζεται μία φορά</value>
@@ -76,7 +75,7 @@
     <value>Αποθηκεύστε αυτές τις μεταβλητές ως κεκρυμμένα μυστικά CI αντί να δεσμεύετε διαπιστευτήρια στον έλεγχο πηγής.</value>
   </data>
   <data name="Store this secret in your password manager or CI secrets vault." xml:space="preserve">
-    <value>Αποθηκεύστε αυτό το απόρρητο στον διαχειριστή κωδικών πρόσβασης ή στο θηκάσι απόρρητων CI.</value>
+    <value>Αποθηκεύστε αυτό το απόρρητο στον διαχειριστή κωδικών πρόσβασης ή στο θησαυροφυλάκιο απορρήτων CI.</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>Συνολικές Κλήσεις</value>
@@ -85,13 +84,13 @@
     <value>Χρήση σε CI / Μεταβλητές Περιβάλλοντος (Συνιστάται)</value>
   </data>
   <data name="Use this key to authenticate CI pipelines, the EsrpSign SDK, or HTTP signing requests with your current account permissions." xml:space="preserve">
-    <value>Χρησιμοποιήστε αυτόν τον κλειδί για την έλεγχο ταυτότητας γραμμών CI, του SDK EsrpSign ή αιτημάτων υπογραφής HTTP με τις τρέχουσες άδειες του λογαριασμού σας.</value>
+    <value>Χρησιμοποιήστε αυτό το κλειδί για τον έλεγχο ταυτότητας γραμμών CI, του SDK EsrpSign ή αιτημάτων υπογραφής HTTP με τις τρέχουσες άδειες του λογαριασμού σας.</value>
   </data>
   <data name="Use with the .NET SDK" xml:space="preserve">
     <value>Χρήση με το .NET SDK</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>Ο νέος κλειδί API σας</value>
+    <value>Το νέο σας κλειδί API</value>
   </data>
 
 </root>

@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:schema id="root">
+        <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
+        </xs:element>
+    </xs:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -28,13 +27,13 @@
     <value>Επιβεβαίωση Κατάργησης</value>
   </data>
   <data name="Expired" xml:space="preserve">
-    <value>Ληγμένη</value>
+    <value>Ληγμένο</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Λήγει</value>
   </data>
   <data name="Key Prefix" xml:space="preserve">
-    <value>Πρόθεσμο κλειδιού</value>
+    <value>Πρόθεμα κλειδιού</value>
   </data>
   <data name="Last Used" xml:space="preserve">
     <value>Τελευταία χρήση</value>
@@ -43,7 +42,7 @@
     <value>Ποτέ</value>
   </data>
   <data name="Permanently disable this credential so it can no longer authenticate." xml:space="preserve">
-    <value>Απενεργοποιήστε οριστικά αυτό το διαπιστευματικό ώστε να μην μπορεί πλέον να επιβεβαιώνει την ταυτότητα.</value>
+    <value>Απενεργοποιήστε οριστικά αυτό το διαπιστευτήριο ώστε να μην μπορεί πλέον να πραγματοποιεί έλεγχο ταυτότητας.</value>
   </data>
   <data name="Revoke API Key" xml:space="preserve">
     <value>Αναίρεση κλειδιού API</value>
@@ -52,7 +51,7 @@
     <value>Ακύρωση Κλειδιού</value>
   </data>
   <data name="This action cannot be undone. Clients and CI pipelines using this key will immediately lose signing access." xml:space="preserve">
-    <value>Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Οι πελάτες και οι γραμμές CI που χρησιμοποιούν αυτόν τον κλειδί θα χάσουν άμεσα την πρόσβαση υπογραφής.</value>
+    <value>Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Οι πελάτες και οι γραμμές CI που χρησιμοποιούν αυτό το κλειδί θα χάσουν άμεσα την πρόσβαση υπογραφής.</value>
   </data>
   <data name="Total Calls" xml:space="preserve">
     <value>Σύνολο κλήσεων</value>
