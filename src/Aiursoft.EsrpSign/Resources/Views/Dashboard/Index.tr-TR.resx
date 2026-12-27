@@ -1,10 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <xs:schema id="root">
-        <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-    </xs:schema>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -18,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Uzun süre çalışan görevler için "fire-and-forget" desteği (e-postalar veya AI gibi), kuyruk yönetimi, paralel işlem ve iptal için grafik arayüzle birlikte.</value>
+    <value>Uzun süre çalışan görevler için &quot;fire-and-forget&quot; desteği (e-postalar veya AI gibi), kuyruk yönetimi, paralel işlem ve iptal için grafik arayüzle birlikte.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>Hassas izin yönetimi için yerleşik bir Rol Tabanlı Erişim Kontrolü (RBAC) sistemi.</value>
@@ -119,7 +120,7 @@
   <data name="Details" xml:space="preserve">
     <value>Detaylar</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Yalnızca UTC ile geliştirin; sistem tarihleri otomatik olarak kullanıcının yerel saat dilimine dönüştürür ve görüntüler.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -185,7 +186,7 @@
   <data name="No company signing keys have been created yet." xml:space="preserve">
     <value>Henüz şirket imzalama anahtarı oluşturulmadı.</value>
   </data>
-  <data name="Open the key's details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
     <value>CI yapılandırmasından önce şifrenizin özel anahtarı açtığını doğrulamak için anahtarın ayrıntılar sayfasını açın.</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
@@ -242,10 +243,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Akıllı Yapılandırma Geçersiz Kılma</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Akıllı karanlık mod, kullanıcı sistem ayarlarına uyar.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Kullanıcının sistem ayarlarına otomatik olarak uyum sağlayan akıllı karanlık mod.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">

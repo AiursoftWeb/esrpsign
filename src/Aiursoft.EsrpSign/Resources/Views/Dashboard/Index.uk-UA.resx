@@ -1,10 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <xs:schema id="root">
-        <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-    </xs:schema>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -39,19 +40,19 @@
     <value>Переклади на основі ШІ</value>
   </data>
   <data name="Active Bearer tokens bound to your account for CI pipelines and SDK clients." xml:space="preserve">
-    <value>Активні Bearer-токени, прив'язані до вашого облікового запису для CI-конвеєрів та SDK-клієнтів.</value>
+    <value>Активні Bearer-токени, прив&apos;язані до вашого облікового запису для CI-конвеєрів та SDK-клієнтів.</value>
   </data>
   <data name="All Signing Keys" xml:space="preserve">
     <value>Усі ключі підпису</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Усі залежності автоматично реєструються та завжди доступні через ін'єкцію в конструктор.</value>
+    <value>Усі залежності автоматично реєструються та завжди доступні через ін&apos;єкцію в конструктор.</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>Автоматичний темний режим</value>
   </data>
   <data name="Automatic Dependency Injection" xml:space="preserve">
-    <value>Автоматична Ін'єкція Залежностей</value>
+    <value>Автоматична Ін&apos;єкція Залежностей</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Автоматичне управління часовими зонами</value>
@@ -119,7 +120,7 @@
   <data name="Details" xml:space="preserve">
     <value>Деталі</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Розробляйте виключно в UTC, тоді як система автоматично перетворює та відображає дати у часовому поясі користувача.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
@@ -132,10 +133,10 @@
     <value>Динамічна навігаційна панель</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Легко переключатися між постачальниками баз даних, включаючи SQLite, MySQL, SQL Server та вбудовану базу даних у пам'яті для тестування.</value>
+    <value>Легко переключатися між постачальниками баз даних, включаючи SQLite, MySQL, SQL Server та вбудовану базу даних у пам&apos;яті для тестування.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та оперативною базою даних у пам'яті для тестування.</value>
+    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та оперативною базою даних у пам&apos;яті для тестування.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>Легко створюйте інтеграційні тести за допомогою ін-меморі баз даних, тимчасових файлових систем, вбудованого мокування та симуляції реальних HTTP-запитів.</value>
@@ -185,7 +186,7 @@
   <data name="No company signing keys have been created yet." xml:space="preserve">
     <value>Ключі підписання компанії ще не створено.</value>
   </data>
-  <data name="Open the key's details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
+  <data name="Open the key&apos;s details page to verify your passphrase unlocks the private key before configuring CI." xml:space="preserve">
     <value>Відкрийте сторінку деталей ключа, щоб переконатися, що ваш пароль розблоковує приватний ключ, перед налаштуванням CI.</value>
   </data>
   <data name="OpenID Connect Integration" xml:space="preserve">
@@ -242,10 +243,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Розумні перевизначення конфігурації</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Розумний темний режим, який адаптується до налаштувань системи користувача.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Розумний темний режим, який автоматично адаптується до системних налаштувань користувача.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">

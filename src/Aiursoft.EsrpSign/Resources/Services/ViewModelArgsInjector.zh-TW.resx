@@ -1,10 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-    <xs:schema id="root">
-        <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-    </xs:schema>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
     <resheader name="resmimetype">
         <value>text/microsoft-resx</value>
     </resheader>
@@ -64,6 +65,9 @@
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>建立 API 金鑰</value>
+  </data>
+  <data name="Create Company Signing Key" xml:space="preserve">
+    <value>建立公司簽章金鑰</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>建立角色</value>
@@ -161,11 +165,17 @@
   <data name="Settings" xml:space="preserve">
     <value>設定</value>
   </data>
+  <data name="Sign Data" xml:space="preserve">
+    <value>簽署資料</value>
+  </data>
   <data name="Sign out" xml:space="preserve">
     <value>登出</value>
   </data>
   <data name="Signing" xml:space="preserve">
     <value>簽章</value>
+  </data>
+  <data name="Signing Key Details" xml:space="preserve">
+    <value>簽章金鑰詳細資訊</value>
   </data>
   <data name="System" xml:space="preserve">
     <value>系統</value>
@@ -186,4 +196,4 @@
     <value>使用者</value>
   </data>
 
-<data name="Signing Key Details" xml:space="preserve"><value>簽章金鑰詳細資訊</value></data><data name="Create Company Signing Key" xml:space="preserve"><value>建立公司簽章金鑰</value></data><data name="Sign Data" xml:space="preserve"><value>簽署資料</value></data></root>
+</root>
